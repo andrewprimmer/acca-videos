@@ -1,0 +1,566 @@
+ACCA LW Corporate and Business Law: full lectures for YouTube
+============================================================
+
+HOW TO UPLOAD (YouTube Studio)
+1. Create the playlist first: Content > Playlists > New playlist. Title and description below. Visibility: Public.
+2. Upload: Create > Upload videos, select all 14 .mp4 files from this release at once.
+3. For each video: paste the Title and Description below, add the thumbnail (Thumbnail > Upload file > the matching -thumbnail.jpg), pick the playlist, choose 'No, it's not made for kids'.
+4. Subtitles: on the Video elements step, Add subtitles > Upload file > With timing > the matching .srt (language English).
+5. Visibility: Public. Chapters appear automatically from the timestamps in the description.
+6. Send the playlist link (and video links) back so they can be embedded on the lecture pages.
+
+------------------------------------------------------------
+PLAYLIST
+------------------------------------------------------------
+Title: ACCA LW Corporate and Business Law (full lectures)
+Description:
+Free full narrated lectures for English business and company law for the ACCA Corporate and Business Law exam. 14 lectures following the ACCA syllabus, each with six two-minute microteach videos, slides and interactive exercises on the course site.
+Course site: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/
+Independent study material; not produced or endorsed by ACCA.
+
+------------------------------------------------------------
+LECTURE 1
+------------------------------------------------------------
+Video file: ACCA-LW-Lecture-01.mp4
+Thumbnail: ACCA-LW-Lecture-01-thumbnail.jpg
+Subtitles: ACCA-LW-Lecture-01.srt
+Title: ACCA LW Lecture 1: The English legal system | Corporate and Business Law
+Description:
+What law is and how it is classified, criminal and civil law, the civil and criminal courts, case law and the doctrine of precedent, Acts of Parliament and delegated legislation, statutory interpretation, and human rights law.
+
+By the end you should be able to:
+- Distinguish criminal from civil law and other classifications
+- Explain the structure of the civil and criminal courts
+- Explain case law and the doctrine of precedent
+- Explain legislation and evaluate delegated legislation
+- Apply the rules and presumptions of statutory interpretation
+- Explain the impact of the Human Rights Act 1998
+
+Chapters:
+0:00 Introduction
+1:03 Warm-up
+1:46 1.1 Law and its types
+5:13 1.2 The courts
+8:46 1.3 Case law and precedent
+11:45 1.4 Legislation
+15:10 1.5 Statutory interpretation
+18:44 1.6 Human rights
+21:58 Case study
+24:31 Exam practice
+26:05 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/lecture-01.html
+Full course: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/
+Syllabus areas: A1a–A2d
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA LW, Corporate and Business Law, The English legal system, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 2
+------------------------------------------------------------
+Video file: ACCA-LW-Lecture-02.mp4
+Thumbnail: ACCA-LW-Lecture-02-thumbnail.jpg
+Subtitles: ACCA-LW-Lecture-02.srt
+Title: ACCA LW Lecture 2: Forming a contract | Corporate and Business Law
+Description:
+The essential elements of a simple contract, offer and invitation to treat, how an offer ends, acceptance and the postal rule, consideration and its adequacy and sufficiency, part payment and promissory estoppel, privity of contract, and the intention to create legal relations.
+
+By the end you should be able to:
+- Explain the elements of a simple contract
+- Distinguish an offer from an invitation to treat
+- Explain how an offer ends
+- Explain the rules of acceptance, including the postal rule
+- Explain consideration, its sufficiency and part payment
+- Explain privity and the intention to create legal relations
+
+Chapters:
+0:00 Introduction
+1:01 Warm-up
+1:43 2.1 Offer or invitation to treat?
+5:17 2.2 How an offer ends
+8:58 2.3 Acceptance
+12:13 2.4 Consideration
+15:27 2.5 Existing duties and part payment
+18:52 2.6 Privity and intention
+22:20 Case study
+25:07 Exam practice
+26:41 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/lecture-02.html
+Full course: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/
+Syllabus areas: B1a–B1h
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA LW, Corporate and Business Law, Forming a contract, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 3
+------------------------------------------------------------
+Video file: ACCA-LW-Lecture-03.mp4
+Thumbnail: ACCA-LW-Lecture-03-thumbnail.jpg
+Subtitles: ACCA-LW-Lecture-03.srt
+Title: ACCA LW Lecture 3: Contract terms and exclusion clauses | Corporate and Business Law
+Description:
+Terms and mere representations, conditions, warranties and innominate terms, terms implied by the courts and by statute, how exclusion clauses are incorporated and interpreted, the Unfair Contract Terms Act 1977 for business contracts, and the Consumer Rights Act 2015 for consumers.
+
+By the end you should be able to:
+- Distinguish terms from mere representations
+- Distinguish conditions, warranties and innominate terms
+- Explain terms implied by the courts and by statute
+- Explain how exclusion clauses are incorporated
+- Apply the Unfair Contract Terms Act 1977
+- Explain consumer protection under the Consumer Rights Act 2015
+
+Chapters:
+0:00 Introduction
+0:58 Warm-up
+1:39 3.1 Term or representation?
+4:45 3.2 Conditions, warranties and innominate terms
+7:51 3.3 Implied terms
+11:19 3.4 Incorporating exclusion clauses
+14:29 3.5 Interpretation and UCTA
+18:04 3.6 Consumer contracts
+21:12 Case study
+23:58 Exam practice
+25:39 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/lecture-03.html
+Full course: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/
+Syllabus areas: B2a–B2c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA LW, Corporate and Business Law, Contract terms and exclusion clauses, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 4
+------------------------------------------------------------
+Video file: ACCA-LW-Lecture-04.mp4
+Thumbnail: ACCA-LW-Lecture-04-thumbnail.jpg
+Subtitles: ACCA-LW-Lecture-04.srt
+Title: ACCA LW Lecture 4: Breach of contract and remedies | Corporate and Business Law
+Description:
+How contracts are discharged by performance, agreement and frustration, actual and anticipatory breach, damages and the rules on remoteness, measure and mitigation, liquidated damages and penalties, action for the price and quantum meruit, and the equitable remedies of specific performance and injunction.
+
+By the end you should be able to:
+- Explain discharge by performance and agreement
+- Explain frustration and its effects
+- Explain actual and anticipatory breach
+- Explain the rules on damages: remoteness, measure and mitigation
+- Distinguish liquidated damages from penalties
+- Explain specific performance and injunctions
+
+Chapters:
+0:00 Introduction
+0:57 Warm-up
+1:38 4.1 Discharge by performance and agreement
+5:00 4.2 Frustration
+8:35 4.3 Breach
+11:38 4.4 Damages
+14:52 4.5 Agreed damages and other claims
+18:09 4.6 Equitable remedies
+21:07 Case study
+24:00 Exam practice
+25:46 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/lecture-04.html
+Full course: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/
+Syllabus areas: B3a–B3d
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA LW, Corporate and Business Law, Breach of contract and remedies, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 5
+------------------------------------------------------------
+Video file: ACCA-LW-Lecture-05.mp4
+Thumbnail: ACCA-LW-Lecture-05-thumbnail.jpg
+Subtitles: ACCA-LW-Lecture-05.srt
+Title: ACCA LW Lecture 5: Negligence and professional liability | Corporate and Business Law
+Description:
+What a tort is, the tort of passing off, negligence: duty of care, breach and the standard of care, causation and remoteness, defences, vicarious liability, and the duty of care owed by accountants and auditors for negligent misstatements.
+
+By the end you should be able to:
+- Explain what a tort is and how it differs from contract
+- Explain the tort of passing off
+- Explain when a duty of care exists
+- Explain breach, causation and remoteness
+- Explain the defences and vicarious liability
+- Explain the duty of care of accountants and auditors
+
+Chapters:
+0:00 Introduction
+1:01 Warm-up
+1:46 5.1 Torts and passing off
+4:54 5.2 Duty of care
+8:10 5.3 Breach of duty
+11:29 5.4 Causation and remoteness
+14:40 5.5 Defences and vicarious liability
+17:59 5.6 Accountants and auditors
+21:42 Case study
+24:43 Exam practice
+26:17 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/lecture-05.html
+Full course: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/
+Syllabus areas: B4a–B4f
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA LW, Corporate and Business Law, Negligence and professional liability, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 6
+------------------------------------------------------------
+Video file: ACCA-LW-Lecture-06.mp4
+Thumbnail: ACCA-LW-Lecture-06-thumbnail.jpg
+Subtitles: ACCA-LW-Lecture-06.srt
+Title: ACCA LW Lecture 6: Employment law | Corporate and Business Law
+Description:
+Employees and the self-employed, the contract of employment and the duties of employer and employee, termination by notice, summary and constructive dismissal, wrongful dismissal, unfair dismissal and its remedies, and redundancy.
+
+By the end you should be able to:
+- Distinguish employees from the self-employed
+- Explain the duties of employers and employees
+- Explain notice, summary and constructive dismissal
+- Explain wrongful dismissal and its remedy
+- Explain unfair dismissal and its remedies
+- Explain redundancy and calculate redundancy pay
+
+Chapters:
+0:00 Introduction
+1:08 Warm-up
+1:53 6.1 Employee or self-employed?
+5:31 6.2 The contract and the duties
+9:04 6.3 Notice, summary and constructive dismissal
+12:25 6.4 Wrongful dismissal
+15:25 6.5 Unfair dismissal
+19:05 6.6 Redundancy
+22:22 Case study
+25:00 Exam practice
+26:44 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/lecture-06.html
+Full course: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/
+Syllabus areas: C1a–C2f
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA LW, Corporate and Business Law, Employment law, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 7
+------------------------------------------------------------
+Video file: ACCA-LW-Lecture-07.mp4
+Thumbnail: ACCA-LW-Lecture-07-thumbnail.jpg
+Subtitles: ACCA-LW-Lecture-07.srt
+Title: ACCA LW Lecture 7: Agency and partnerships | Corporate and Business Law
+Description:
+The role of an agent, how agency is created, actual and apparent authority, the liability of principal and agent, partnerships under the Partnership Act 1890, partners' authority and liability for the firm's debts, limited partnerships and LLPs, and dissolution.
+
+By the end you should be able to:
+- Explain the role of an agent
+- Explain how agency is created
+- Explain actual and apparent authority
+- Explain the liability of principal and agent
+- Explain partnerships and partners' authority and liability
+- Explain dissolution and distribution of a partnership's assets
+
+Chapters:
+0:00 Introduction
+1:02 Warm-up
+1:46 7.1 What an agent is, and how agency starts
+5:06 7.2 The agent's authority
+8:13 7.3 Duties, rights and liability
+11:39 7.4 Partnerships
+15:08 7.5 Partners' authority and liability
+18:50 7.6 Partners' rights and dissolution
+22:08 Case study
+24:47 Exam practice
+26:31 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/lecture-07.html
+Full course: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/
+Syllabus areas: D1a–D2e
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA LW, Corporate and Business Law, Agency and partnerships, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 8
+------------------------------------------------------------
+Video file: ACCA-LW-Lecture-08.mp4
+Thumbnail: ACCA-LW-Lecture-08-thumbnail.jpg
+Subtitles: ACCA-LW-Lecture-08.srt
+Title: ACCA LW Lecture 8: Companies and legal personality | Corporate and Business Law
+Description:
+Sole traders, partnerships and companies compared, limited liability, types of company, especially private and public companies, separate legal personality and the veil of incorporation, and when the veil is lifted by statute and by the courts.
+
+By the end you should be able to:
+- Distinguish sole traders, partnerships and companies
+- Explain the meaning and effect of limited liability
+- Distinguish private and public companies
+- Explain separate legal personality
+- Explain when statute lifts the veil
+- Explain when the courts lift the veil
+
+Chapters:
+0:00 Introduction
+0:57 Warm-up
+1:41 8.1 Sole trader, partnership or company?
+4:49 8.2 Limited liability
+7:56 8.3 Private and public companies
+11:21 8.4 Separate legal personality
+14:41 8.5 Lifting the veil: statute
+18:30 8.6 Lifting the veil: the courts
+22:00 Case study
+24:55 Exam practice
+26:49 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/lecture-08.html
+Full course: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/
+Syllabus areas: D3a–D3e
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA LW, Corporate and Business Law, Companies and legal personality, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 9
+------------------------------------------------------------
+Video file: ACCA-LW-Lecture-09.mp4
+Thumbnail: ACCA-LW-Lecture-09-thumbnail.jpg
+Subtitles: ACCA-LW-Lecture-09.srt
+Title: ACCA LW Lecture 9: Forming a company and its constitution | Corporate and Business Law
+Description:
+Promoters and their duties, pre-incorporation contracts, registering a company, statutory books, registers and the confirmation statement, the constitution and its effect as a contract, the model articles, altering the articles, and the rules on company names.
+
+By the end you should be able to:
+- Explain the role and duties of promoters
+- Explain the effect of pre-incorporation contracts
+- Explain how a company is registered
+- Explain the statutory books, registers and returns
+- Explain the constitution and its effect as a contract
+- Explain how articles and names can be changed
+
+Chapters:
+0:00 Introduction
+1:01 Warm-up
+1:44 9.1 Promoters
+4:56 9.2 Pre-incorporation contracts
+8:06 9.3 Registering a company
+11:35 9.4 Statutory books and returns
+14:58 9.5 The constitution
+18:42 9.6 Changing the articles; company names
+22:46 Case study
+25:37 Exam practice
+27:20 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/lecture-09.html
+Full course: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/
+Syllabus areas: D4a–D4h
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA LW, Corporate and Business Law, Forming a company and its constitution, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 10
+------------------------------------------------------------
+Video file: ACCA-LW-Lecture-10.mp4
+Thumbnail: ACCA-LW-Lecture-10-thumbnail.jpg
+Subtitles: ACCA-LW-Lecture-10.srt
+Title: ACCA LW Lecture 10: Share capital and loan capital | Corporate and Business Law
+Description:
+Types of share capital, classes of shares and treasury shares, varying class rights, allotment, pre-emption, rights and bonus issues, issuing shares at a premium and the ban on issuing at a discount, borrowing and debentures, shares compared with loans, fixed and floating charges, and registering charges.
+
+By the end you should be able to:
+- Explain types of capital and classes of shares
+- Explain how class rights are varied
+- Explain allotment, pre-emption, rights and bonus issues
+- Explain premiums, discounts and paying for shares
+- Distinguish loan capital from share capital
+- Distinguish fixed and floating charges and explain registration
+
+Chapters:
+0:00 Introduction
+1:04 Warm-up
+1:48 10.1 Capital and classes of shares
+5:27 10.2 Varying class rights
+9:14 10.3 Allotment, rights and bonus issues
+13:13 10.4 Premium, discount and paying for shares
+16:55 10.5 Loan capital and debentures
+20:23 10.6 Fixed and floating charges
+24:30 Case study
+27:33 Exam practice
+29:16 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/lecture-10.html
+Full course: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/
+Syllabus areas: E1a–E2e
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA LW, Corporate and Business Law, Share capital and loan capital, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 11
+------------------------------------------------------------
+Video file: ACCA-LW-Lecture-11.mp4
+Thumbnail: ACCA-LW-Lecture-11-thumbnail.jpg
+Subtitles: ACCA-LW-Lecture-11.srt
+Title: ACCA LW Lecture 11: Capital maintenance and dividends | Corporate and Business Law
+Description:
+The doctrine of capital maintenance, reducing share capital with a solvency statement or court approval, a company buying back or redeeming its own shares, payments out of capital by private companies, distributable profits and the dividend rules for private and public companies, and the consequences of an unlawful dividend.
+
+By the end you should be able to:
+- Explain the doctrine of capital maintenance
+- Explain how share capital can be reduced
+- Explain how a company buys back or redeems its shares
+- Explain payments out of capital by private companies
+- Calculate distributable profits
+- Apply the public company net assets test and explain unlawful dividends
+
+Chapters:
+0:00 Introduction
+1:01 Warm-up
+1:48 11.1 Why capital is maintained
+5:16 11.2 Reducing share capital
+8:52 11.3 Buying back and redeeming shares
+12:20 11.4 Private companies: paying out of capital
+15:58 11.5 Distributable profits
+19:30 11.6 Public companies and unlawful dividends
+23:08 Case study
+26:14 Exam practice
+27:51 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/lecture-11.html
+Full course: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/
+Syllabus areas: E3a–E3b
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA LW, Corporate and Business Law, Capital maintenance and dividends, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 12
+------------------------------------------------------------
+Video file: ACCA-LW-Lecture-12.mp4
+Thumbnail: ACCA-LW-Lecture-12-thumbnail.jpg
+Subtitles: ACCA-LW-Lecture-12.srt
+Title: ACCA LW Lecture 12: Company directors | Corporate and Business Law
+Description:
+The role of directors and the types of director, appointment, removal and disqualification, the powers of the board, the managing director and individual directors to bind the company, the seven general duties in the Companies Act 2006, and the statutory controls on directors' dealings with their company, including loans and substantial property transactions.
+
+By the end you should be able to:
+- Explain the role and types of director
+- Explain appointment and removal of directors
+- Explain disqualification of directors
+- Explain the powers of directors to bind the company
+- Explain the seven general duties of directors
+- Explain statutory controls on directors' dealings with the company
+
+Chapters:
+0:00 Introduction
+1:00 Warm-up
+1:38 12.1 Who is a director?
+5:11 12.2 Appointment and removal
+8:45 12.3 Disqualification
+12:23 12.4 Directors' powers and authority
+16:09 12.5 Directors' general duties
+20:40 12.6 Dealings with the company
+24:36 Case study
+27:45 Exam practice
+29:38 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/lecture-12.html
+Full course: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/
+Syllabus areas: F1a–F1d
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA LW, Corporate and Business Law, Company directors, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 13
+------------------------------------------------------------
+Video file: ACCA-LW-Lecture-13.mp4
+Thumbnail: ACCA-LW-Lecture-13-thumbnail.jpg
+Subtitles: ACCA-LW-Lecture-13.srt
+Title: ACCA LW Lecture 13: Secretary, auditors and meetings | Corporate and Business Law
+Description:
+The company secretary's role and authority, the appointment, removal, resignation, rights and duties of auditors, the different kinds of company meeting and who can call them, ordinary, special and written resolutions, and the rules on notice, quorum, voting and proxies.
+
+By the end you should be able to:
+- Explain the role and authority of the company secretary
+- Explain how auditors are appointed and removed
+- Explain the rights and duties of auditors
+- Distinguish the kinds of company meeting and who can call them
+- Explain ordinary, special and written resolutions
+- Explain the rules on notice, quorum, voting and proxies
+
+Chapters:
+0:00 Introduction
+1:04 Warm-up
+1:44 13.1 The company secretary
+5:34 13.2 Appointing and removing auditors
+9:38 13.3 Auditors' rights and duties
+13:51 13.4 Kinds of meeting
+17:29 13.5 Resolutions
+21:30 13.6 Running a meeting
+25:45 Case study
+28:36 Exam practice
+30:18 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/lecture-13.html
+Full course: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/
+Syllabus areas: F2a–F3c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA LW, Corporate and Business Law, Secretary, auditors and meetings, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 14
+------------------------------------------------------------
+Video file: ACCA-LW-Lecture-14.mp4
+Thumbnail: ACCA-LW-Lecture-14-thumbnail.jpg
+Subtitles: ACCA-LW-Lecture-14.srt
+Title: ACCA LW Lecture 14: Insolvency and corporate crime | Corporate and Business Law
+Description:
+Compulsory and voluntary liquidation, the order in which a liquidator pays debts, administration as an alternative to liquidation, fraudulent and wrongful trading, insider dealing and market abuse, and money laundering and bribery.
+
+By the end you should be able to:
+- Explain voluntary and compulsory liquidation
+- Explain the order of payment of debts in a liquidation
+- Explain administration as an alternative to liquidation
+- Explain fraudulent and wrongful trading
+- Explain insider dealing and market abuse
+- Explain money laundering and bribery offences
+
+Chapters:
+0:00 Introduction
+1:05 Warm-up
+1:49 14.1 Winding up a company
+6:34 14.2 Who gets paid, and in what order
+11:11 14.3 Administration
+15:22 14.4 Fraudulent and wrongful trading
+19:45 14.5 Insider dealing and market abuse
+24:12 14.6 Money laundering and bribery
+28:52 Case study
+31:56 Exam practice
+33:38 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/lecture-14.html
+Full course: https://andrewprimmer.com/teaching/acca/corporate-and-business-law/
+Syllabus areas: G1a–H1f
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA LW, Corporate and Business Law, Insolvency and corporate crime, ACCA exam, accounting
+

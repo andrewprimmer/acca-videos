@@ -1,0 +1,566 @@
+ACCA AA Audit and Assurance: full lectures for YouTube
+============================================================
+
+HOW TO UPLOAD (YouTube Studio)
+1. Create the playlist first: Content > Playlists > New playlist. Title and description below. Visibility: Public.
+2. Upload: Create > Upload videos, select all 14 .mp4 files from this release at once.
+3. For each video: paste the Title and Description below, add the thumbnail (Thumbnail > Upload file > the matching -thumbnail.jpg), pick the playlist, choose 'No, it's not made for kids'.
+4. Subtitles: on the Video elements step, Add subtitles > Upload file > With timing > the matching .srt (language English).
+5. Visibility: Public. Chapters appear automatically from the timestamps in the description.
+6. Send the playlist link (and video links) back so they can be embedded on the lecture pages.
+
+------------------------------------------------------------
+PLAYLIST
+------------------------------------------------------------
+Title: ACCA AA Audit and Assurance (full lectures)
+Description:
+Free full narrated lectures for auditing for the ACCA Audit and Assurance exam. 14 lectures following the ACCA syllabus, each with six two-minute microteach videos, slides and interactive exercises on the course site.
+Course site: https://andrewprimmer.com/teaching/acca/audit-and-assurance/
+Independent study material; not produced or endorsed by ACCA.
+
+------------------------------------------------------------
+LECTURE 1
+------------------------------------------------------------
+Video file: ACCA-AA-Lecture-01.mp4
+Thumbnail: ACCA-AA-Lecture-01-thumbnail.jpg
+Subtitles: ACCA-AA-Lecture-01.srt
+Title: ACCA AA Lecture 1: Audit and assurance engagements | Audit and Assurance
+Description:
+Why companies are audited: agency, stewardship and accountability; what an assurance engagement is and its five elements; reasonable and limited assurance; how external auditors are regulated, appointed and removed; their rights and duties; ISAs; and the limitations of an audit.
+
+By the end you should be able to:
+- Explain the agency problem and why audits exist
+- Describe the five elements of an assurance engagement
+- Compare reasonable and limited assurance
+- Explain how auditors are regulated and the role of ISAs
+- Describe the rules on appointment, removal, rights and duties
+- Explain the limitations of an audit and the expectation gap
+
+Chapters:
+0:00 Introduction
+1:01 Warm-up
+1:44 1.1 Why audits exist
+6:36 1.2 Assurance engagements
+10:52 1.3 Reasonable and limited assurance
+15:09 1.4 Regulating auditors and ISAs
+19:17 1.5 Appointment, removal, rights and duties
+23:32 1.6 The limitations of an audit
+27:21 Case study
+30:41 Exam practice
+31:58 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/audit-and-assurance/lecture-01.html
+Full course: https://andrewprimmer.com/teaching/acca/audit-and-assurance/
+Syllabus areas: A1a–A2g
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA AA, Audit and Assurance, Audit and assurance engagements, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 2
+------------------------------------------------------------
+Video file: ACCA-AA-Lecture-02.mp4
+Thumbnail: ACCA-AA-Lecture-02-thumbnail.jpg
+Subtitles: ACCA-AA-Lecture-02.srt
+Title: ACCA AA Lecture 2: Audit quality and corporate governance | Audit and Assurance
+Description:
+Quality management in audit firms and on each engagement: resources, direction, supervision and review, monitoring and remediation; spotting quality deficiencies; corporate governance codes and directors' responsibilities for risk management and internal control; and audit committees.
+
+By the end you should be able to:
+- Explain the objectives of quality management in audit firms
+- Describe quality procedures on an individual audit
+- Identify quality deficiencies and recommend remedies
+- Explain the purpose of corporate governance and its main principles
+- Evaluate governance deficiencies and recommend improvements
+- Explain the roles, benefits and limitations of audit committees
+
+Chapters:
+0:00 Introduction
+1:01 Warm-up
+1:43 2.1 Quality management in an audit firm
+5:32 2.2 Quality on the engagement
+9:30 2.3 Spotting quality deficiencies
+13:18 2.4 Corporate governance
+17:21 2.5 Directors, risk and internal control
+21:48 2.6 Audit committees
+25:48 Case study
+28:43 Exam practice
+30:22 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/audit-and-assurance/lecture-02.html
+Full course: https://andrewprimmer.com/teaching/acca/audit-and-assurance/
+Syllabus areas: A2h–A3f
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA AA, Audit and Assurance, Audit quality and corporate governance, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 3
+------------------------------------------------------------
+Video file: ACCA-AA-Lecture-03.mp4
+Thumbnail: ACCA-AA-Lecture-03-thumbnail.jpg
+Subtitles: ACCA-AA-Lecture-03.srt
+Title: ACCA AA Lecture 3: Professional ethics | Audit and Assurance
+Description:
+ACCA's Code of Ethics and Conduct: the five fundamental principles, the conceptual framework, the five threats to objectivity and the safeguards against them, fees, financial interests, non-audit services, long association, confidentiality, conflicts of interest, and what to do about a breach.
+
+By the end you should be able to:
+- Explain the five fundamental principles
+- Apply the conceptual framework to threats
+- Evaluate self-interest threats from fees, interests and gifts
+- Evaluate self-review and advocacy threats from non-audit services
+- Evaluate familiarity and intimidation threats
+- Explain confidentiality, conflicts of interest and breaches
+
+Chapters:
+0:00 Introduction
+1:02 Warm-up
+1:42 3.1 The fundamental principles
+5:55 3.2 Threats and the conceptual framework
+10:12 3.3 Self-interest: fees, interests, gifts and loans
+14:58 3.4 Self-review and non-audit services
+19:20 3.5 Familiarity and intimidation
+23:42 3.6 Confidentiality, conflicts and breaches
+27:50 Case study
+30:36 Exam practice
+32:22 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/audit-and-assurance/lecture-03.html
+Full course: https://andrewprimmer.com/teaching/acca/audit-and-assurance/
+Syllabus areas: A4a–A4e
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA AA, Audit and Assurance, Professional ethics, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 4
+------------------------------------------------------------
+Video file: ACCA-AA-Lecture-04.mp4
+Thumbnail: ACCA-AA-Lecture-04-thumbnail.jpg
+Subtitles: ACCA-AA-Lecture-04.srt
+Title: ACCA AA Lecture 4: Accepting the engagement and audit risk | Audit and Assurance
+Description:
+What a firm checks before accepting or continuing an audit, professional clearance, the preconditions for an audit, engagement letters, professional scepticism and judgement, the audit risk model, and how to identify audit risks in a scenario and plan the auditor's response.
+
+By the end you should be able to:
+- Explain what a firm considers before accepting or continuing an audit
+- Describe the preconditions for an audit
+- Explain the purpose and contents of engagement letters
+- Explain professional scepticism and professional judgement
+- Explain the components of audit risk
+- Identify audit risks and plan responses
+
+Chapters:
+0:00 Introduction
+0:55 Warm-up
+1:34 4.1 Before accepting an audit
+5:49 4.2 Preconditions for an audit
+9:19 4.3 The engagement letter
+13:07 4.4 Professional scepticism and judgement
+17:35 4.5 The audit risk model
+21:54 4.6 Identifying audit risks and responses
+26:41 Case study
+29:51 Exam practice
+31:32 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/audit-and-assurance/lecture-04.html
+Full course: https://andrewprimmer.com/teaching/acca/audit-and-assurance/
+Syllabus areas: B1a–B3b
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA AA, Audit and Assurance, Accepting the engagement and audit risk, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 5
+------------------------------------------------------------
+Video file: ACCA-AA-Lecture-05.mp4
+Thumbnail: ACCA-AA-Lecture-05-thumbnail.jpg
+Subtitles: ACCA-AA-Lecture-05.srt
+Title: ACCA AA Lecture 5: Materiality and understanding the entity | Audit and Assurance
+Description:
+What materiality means and how to calculate it, performance materiality and the clearly trivial threshold, what the auditor must understand about the entity and its environment under ISA 315, and how analytical procedures and key ratios reveal risks at the planning stage.
+
+By the end you should be able to:
+- Explain materiality and its quantitative and qualitative aspects
+- Calculate materiality using appropriate benchmarks
+- Explain and set performance materiality
+- Describe what the auditor must understand about the entity
+- Explain the use of analytical procedures at planning
+- Compute and interpret key ratios to identify audit risks
+
+Chapters:
+0:00 Introduction
+0:55 Warm-up
+1:38 5.1 What materiality means
+5:28 5.2 Calculating materiality
+9:23 5.3 Performance materiality
+13:27 5.4 Understanding the entity
+17:36 5.5 Analytical procedures at planning
+21:32 5.6 Key ratios
+26:23 Case study
+29:30 Exam practice
+31:15 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/audit-and-assurance/lecture-05.html
+Full course: https://andrewprimmer.com/teaching/acca/audit-and-assurance/
+Syllabus areas: B3c–B4c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA AA, Audit and Assurance, Materiality and understanding the entity, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 6
+------------------------------------------------------------
+Video file: ACCA-AA-Lecture-06.mp4
+Thumbnail: ACCA-AA-Lecture-06-thumbnail.jpg
+Subtitles: ACCA-AA-Lecture-06.srt
+Title: ACCA AA Lecture 6: Fraud, laws, planning and documentation | Audit and Assurance
+Description:
+Fraud and error and who is responsible for them, how auditors respond to fraud risk, the auditor's duties on laws and regulations and money laundering, the overall audit strategy and audit plan, interim and final audits, and audit documentation and its retention.
+
+By the end you should be able to:
+- Distinguish fraud from error and explain the fraud triangle
+- Explain responsibilities and responses to fraud risk
+- Explain the auditor's duties on laws, regulations and money laundering
+- Explain the benefits of planning and the strategy and plan
+- Compare interim and final audits
+- Explain the purpose, contents and retention of audit documentation
+
+Chapters:
+0:00 Introduction
+1:08 Warm-up
+1:49 6.1 Fraud and error
+6:13 6.2 Responding to fraud risk
+10:51 6.3 Laws and regulations
+15:37 6.4 Audit strategy and audit plan
+19:30 6.5 Interim and final audits
+23:18 6.6 Audit documentation
+27:55 Case study
+31:14 Exam practice
+32:49 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/audit-and-assurance/lecture-06.html
+Full course: https://andrewprimmer.com/teaching/acca/audit-and-assurance/
+Syllabus areas: B5a–B6i
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA AA, Audit and Assurance, Fraud, laws, planning and documentation, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 7
+------------------------------------------------------------
+Video file: ACCA-AA-Lecture-07.mp4
+Thumbnail: ACCA-AA-Lecture-07-thumbnail.jpg
+Subtitles: ACCA-AA-Lecture-07.srt
+Title: ACCA AA Lecture 7: Internal control systems | Audit and Assurance
+Description:
+Why auditors need to understand internal control, the five components of internal control, types of control activity, recording systems with narrative notes, flowcharts and questionnaires, evaluating deficiencies and the limitations of internal control, and general IT controls and information processing controls.
+
+By the end you should be able to:
+- Explain why the auditor must understand internal control
+- Describe the five components of internal control
+- Identify types of control activity
+- Compare methods of recording systems
+- Evaluate deficiencies and explain the limitations of internal control
+- Distinguish general IT controls from information processing controls
+
+Chapters:
+0:00 Introduction
+1:02 Warm-up
+1:43 7.1 Why auditors study internal control
+5:50 7.2 The five components
+9:58 7.3 Control activities
+13:52 7.4 Recording the system
+17:59 7.5 Deficiencies and limitations
+22:06 7.6 IT controls
+26:45 Case study
+29:33 Exam practice
+31:16 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/audit-and-assurance/lecture-07.html
+Full course: https://andrewprimmer.com/teaching/acca/audit-and-assurance/
+Syllabus areas: C1a–C3a
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA AA, Audit and Assurance, Internal control systems, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 8
+------------------------------------------------------------
+Video file: ACCA-AA-Lecture-08.mp4
+Thumbnail: ACCA-AA-Lecture-08-thumbnail.jpg
+Subtitles: ACCA-AA-Lecture-08.srt
+Title: ACCA AA Lecture 8: Tests of controls and reporting deficiencies | Audit and Assurance
+Description:
+Control objectives, controls and tests of controls in the sales, purchases, payroll, inventory, bank and cash, and non-current asset cycles, and how auditors report significant deficiencies to management and those charged with governance.
+
+By the end you should be able to:
+- Describe tests of controls and apply them to the sales cycle
+- Explain controls and tests in the purchases cycle
+- Explain controls and tests in the payroll cycle
+- Explain controls and tests for inventory, bank and cash
+- Explain controls and tests for non-current assets
+- Report significant deficiencies to those charged with governance
+
+Chapters:
+0:00 Introduction
+1:05 Warm-up
+1:43 8.1 Tests of controls and the sales cycle
+6:19 8.2 The purchases cycle
+10:11 8.3 The payroll cycle
+13:53 8.4 Inventory, bank and cash
+17:40 8.5 Non-current assets
+21:13 8.6 Reporting deficiencies
+26:01 Case study
+28:50 Exam practice
+30:19 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/audit-and-assurance/lecture-08.html
+Full course: https://andrewprimmer.com/teaching/acca/audit-and-assurance/
+Syllabus areas: C3b–C4c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA AA, Audit and Assurance, Tests of controls and reporting deficiencies, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 9
+------------------------------------------------------------
+Video file: ACCA-AA-Lecture-09.mp4
+Thumbnail: ACCA-AA-Lecture-09-thumbnail.jpg
+Subtitles: ACCA-AA-Lecture-09.srt
+Title: ACCA AA Lecture 9: Internal audit | Audit and Assurance
+Description:
+When an organisation needs internal audit, how a good internal audit function is structured, how internal and external audit differ, the scope and limitations of internal audit, outsourcing, the main types of internal audit assignment including value for money and fraud investigations, and internal audit reports.
+
+By the end you should be able to:
+- Explain the factors in deciding whether internal audit is needed
+- Describe best practice in structuring internal audit
+- Compare internal and external audit
+- Explain the scope and limitations of internal audit and outsourcing
+- Describe types of internal audit assignment, including value for money
+- Explain operational audits and the format of internal audit reports
+
+Chapters:
+0:00 Introduction
+1:01 Warm-up
+1:40 9.1 Does Brindley need internal audit?
+5:14 9.2 Best practice for internal audit
+8:55 9.3 Internal v external audit
+12:11 9.4 Scope, limitations and outsourcing
+16:17 9.5 Internal audit assignments
+20:17 9.6 Operational audits and reports
+24:13 Case study
+27:20 Exam practice
+28:56 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/audit-and-assurance/lecture-09.html
+Full course: https://andrewprimmer.com/teaching/acca/audit-and-assurance/
+Syllabus areas: C5a–C6e
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA AA, Audit and Assurance, Internal audit, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 10
+------------------------------------------------------------
+Video file: ACCA-AA-Lecture-10.mp4
+Thumbnail: ACCA-AA-Lecture-10-thumbnail.jpg
+Subtitles: ACCA-AA-Lecture-10.srt
+Title: ACCA AA Lecture 10: Audit evidence, sampling and automated tools | Audit and Assurance
+Description:
+Financial statement assertions, sufficient appropriate evidence and what makes it reliable, the main audit procedures, substantive analytical procedures, auditing accounting estimates, evidence in smaller entities, audit sampling and evaluating its results, and automated tools: audit software, test data and data analytics.
+
+By the end you should be able to:
+- Explain financial statement assertions
+- Explain sufficient appropriate evidence and reliability
+- Describe audit procedures, and tests of controls versus substantive procedures
+- Apply substantive analytics, and audit estimates and small entities
+- Explain audit sampling and evaluate results
+- Explain automated tools and their benefits and challenges
+
+Chapters:
+0:00 Introduction
+0:58 Warm-up
+1:39 10.1 Assertions
+5:27 10.2 Sufficient appropriate evidence
+9:40 10.3 Audit procedures
+13:36 10.4 Analytics, estimates and small entities
+18:16 10.5 Audit sampling
+23:11 10.6 Automated tools and techniques
+27:20 Case study
+30:30 Exam practice
+31:53 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/audit-and-assurance/lecture-10.html
+Full course: https://andrewprimmer.com/teaching/acca/audit-and-assurance/
+Syllabus areas: D1a–D3d, D5a–D5c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA AA, Audit and Assurance, Audit evidence, sampling and automated tools, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 11
+------------------------------------------------------------
+Video file: ACCA-AA-Lecture-11.mp4
+Thumbnail: ACCA-AA-Lecture-11-thumbnail.jpg
+Subtitles: ACCA-AA-Lecture-11.srt
+Title: ACCA AA Lecture 11: Auditing receivables, inventory and bank | Audit and Assurance
+Description:
+Substantive procedures for receivables, including direct confirmation and after-date cash, revenue and prepayments; attending inventory counts, continuous counting, inventory held by third parties, cut-off and valuation at the lower of cost and net realisable value; and bank confirmations, bank reconciliations and cash.
+
+By the end you should be able to:
+- Describe the receivables confirmation process
+- Describe other procedures for receivables, revenue and prepayments
+- Describe procedures before, during and after an inventory count
+- Explain continuous counts, third-party inventory and cut-off
+- Describe procedures for inventory valuation
+- Describe procedures for bank and cash
+
+Chapters:
+0:00 Introduction
+0:54 Warm-up
+1:34 11.1 Confirming receivables
+6:20 11.2 Other receivables evidence and revenue
+10:50 11.3 Attending the inventory count
+15:10 11.4 Continuous counts, third parties and cut-off
+19:22 11.5 Valuing inventory
+23:30 11.6 Bank and cash
+27:52 Case study
+31:29 Exam practice
+32:58 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/audit-and-assurance/lecture-11.html
+Full course: https://andrewprimmer.com/teaching/acca/audit-and-assurance/
+Syllabus areas: D4a, D4b, D4d
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA AA, Audit and Assurance, Auditing receivables, inventory and bank, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 12
+------------------------------------------------------------
+Video file: ACCA-AA-Lecture-12.mp4
+Thumbnail: ACCA-AA-Lecture-12-thumbnail.jpg
+Subtitles: ACCA-AA-Lecture-12.srt
+Title: ACCA AA Lecture 12: Auditing liabilities, non-current assets and equity | Audit and Assurance
+Description:
+Substantive procedures for trade payables, accruals, purchases and payroll, including supplier statement reconciliations and the search for unrecorded liabilities; tangible and intangible non-current assets, depreciation and disposals; loans, provisions and contingencies; and share capital, reserves and directors' remuneration.
+
+By the end you should be able to:
+- Describe procedures for trade payables and the search for unrecorded liabilities
+- Describe procedures for accruals, purchases and payroll
+- Describe procedures for tangible non-current assets
+- Describe procedures for depreciation and intangible assets
+- Describe procedures for loans, provisions and contingencies
+- Describe procedures for share capital, reserves and directors' remuneration
+
+Chapters:
+0:00 Introduction
+1:00 Warm-up
+1:39 12.1 Trade payables
+5:29 12.2 Accruals, expenses and payroll
+9:15 12.3 Tangible non-current assets
+12:58 12.4 Depreciation and intangibles
+16:57 12.5 Loans, provisions and contingencies
+21:25 12.6 Share capital, reserves and directors' pay
+25:27 Case study
+28:40 Exam practice
+30:14 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/audit-and-assurance/lecture-12.html
+Full course: https://andrewprimmer.com/teaching/acca/audit-and-assurance/
+Syllabus areas: D4c, D4e–D4g
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA AA, Audit and Assurance, Auditing liabilities, non-current assets and equity, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 13
+------------------------------------------------------------
+Video file: ACCA-AA-Lecture-13.mp4
+Thumbnail: ACCA-AA-Lecture-13-thumbnail.jpg
+Subtitles: ACCA-AA-Lecture-13.srt
+Title: ACCA AA Lecture 13: Others' work, subsequent events and going concern | Audit and Assurance
+Description:
+Using the work of experts and internal auditors, auditing entities that use service organisations, audit techniques for not-for-profit organisations, the subsequent events review, and going concern: indicators, procedures, disclosures and the effect on the auditor's report.
+
+By the end you should be able to:
+- Explain how the auditor evaluates and uses an expert
+- Explain how the auditor uses internal audit's work
+- Explain the audit of entities using service organisations
+- Apply audit techniques to not-for-profit organisations
+- Explain the auditor's responsibilities and procedures for subsequent events
+- Explain going concern indicators, procedures, disclosures and reporting
+
+Chapters:
+0:00 Introduction
+1:06 Warm-up
+1:45 13.1 Using an expert
+6:05 13.2 Using internal audit
+10:03 13.3 Service organisations
+13:51 13.4 Not-for-profit organisations
+17:44 13.5 Subsequent events
+22:48 13.6 Going concern
+28:34 Case study
+31:47 Exam practice
+33:23 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/audit-and-assurance/lecture-13.html
+Full course: https://andrewprimmer.com/teaching/acca/audit-and-assurance/
+Syllabus areas: D6a–D7a, E1a–E2g
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA AA, Audit and Assurance, Others' work, subsequent events and going concern, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 14
+------------------------------------------------------------
+Video file: ACCA-AA-Lecture-14.mp4
+Thumbnail: ACCA-AA-Lecture-14-thumbnail.jpg
+Subtitles: ACCA-AA-Lecture-14.srt
+Title: ACCA AA Lecture 14: Completion and the auditor's report | Audit and Assurance
+Description:
+Written representations, the overall review of the financial statements, evaluating uncorrected misstatements, the elements of the independent auditor's report, unmodified and modified opinions, and key audit matters, emphasis of matter and other matter paragraphs.
+
+By the end you should be able to:
+- Explain the purpose and reliability of written representations
+- Describe the overall review and evaluate uncorrected misstatements
+- Describe the elements of the auditor's report and an unmodified opinion
+- Explain the types of modified opinion and when each applies
+- Explain key audit matters, emphasis of matter and other matter paragraphs
+- Apply the whole audit process to a scenario
+
+Chapters:
+0:00 Introduction
+1:01 Warm-up
+1:45 14.1 Written representations
+6:35 14.2 The overall review and misstatements
+11:42 14.3 The auditor's report
+15:36 14.4 Modified opinions
+20:24 14.5 KAMs, emphasis of matter and other matter
+25:28 14.6 Putting it all together
+30:15 Case study
+33:52 Exam practice
+35:46 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/audit-and-assurance/lecture-14.html
+Full course: https://andrewprimmer.com/teaching/acca/audit-and-assurance/
+Syllabus areas: E3a–E5e
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA AA, Audit and Assurance, Completion and the auditor's report, ACCA exam, accounting
+

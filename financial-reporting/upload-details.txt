@@ -1,0 +1,566 @@
+ACCA FR Financial Reporting: full lectures for YouTube
+============================================================
+
+HOW TO UPLOAD (YouTube Studio)
+1. Create the playlist first: Content > Playlists > New playlist. Title and description below. Visibility: Public.
+2. Upload: Create > Upload videos, select all 14 .mp4 files from this release at once.
+3. For each video: paste the Title and Description below, add the thumbnail (Thumbnail > Upload file > the matching -thumbnail.jpg), pick the playlist, choose 'No, it's not made for kids'.
+4. Subtitles: on the Video elements step, Add subtitles > Upload file > With timing > the matching .srt (language English).
+5. Visibility: Public. Chapters appear automatically from the timestamps in the description.
+6. Send the playlist link (and video links) back so they can be embedded on the lecture pages.
+
+------------------------------------------------------------
+PLAYLIST
+------------------------------------------------------------
+Title: ACCA FR Financial Reporting (full lectures)
+Description:
+Free full narrated lectures for financial reporting under IFRS for the ACCA Financial Reporting exam. 14 lectures following the ACCA syllabus, each with six two-minute microteach videos, slides and interactive exercises on the course site.
+Course site: https://andrewprimmer.com/teaching/acca/financial-reporting/
+Independent study material; not produced or endorsed by ACCA.
+
+------------------------------------------------------------
+LECTURE 1
+------------------------------------------------------------
+Video file: ACCA-FR-Lecture-01.mp4
+Thumbnail: ACCA-FR-Lecture-01-thumbnail.jpg
+Subtitles: ACCA-FR-Lecture-01.srt
+Title: ACCA FR Lecture 1: The conceptual and regulatory framework | Financial Reporting
+Description:
+Why financial reporting needs a conceptual framework, the qualitative characteristics of useful information, the elements and when to recognise them, measurement bases from historical cost to fair value, and the regulatory framework: the IASB, its due process, national standard setters and the ISSB.
+
+By the end you should be able to:
+- Explain what a conceptual framework is and why it is needed
+- Discuss the qualitative characteristics of useful information
+- Apply the definitions of the elements and the recognition criteria
+- Explain and compare the measurement bases
+- Explain the regulatory framework and the IASB's due process
+- Explain the role of national standard setters and the ISSB
+
+Chapters:
+0:00 Introduction
+1:06 Warm-up
+1:56 1.1 Why a conceptual framework?
+5:47 1.2 Qualitative characteristics of useful information
+9:36 1.3 The elements and recognition
+13:46 1.4 Measurement bases
+17:23 1.5 The regulatory framework and the IASB
+21:01 1.6 National standard setters and the ISSB
+24:22 Case study
+26:34 Exam practice
+27:45 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-reporting/lecture-01.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-reporting/
+Syllabus areas: A1a–A3f
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FR, Financial Reporting, The conceptual and regulatory framework, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 2
+------------------------------------------------------------
+Video file: ACCA-FR-Lecture-02.mp4
+Thumbnail: ACCA-FR-Lecture-02-thumbnail.jpg
+Subtitles: ACCA-FR-Lecture-02.srt
+Title: ACCA FR Lecture 2: Property, plant and equipment | Financial Reporting
+Description:
+IAS 16, IAS 23 and IAS 20: what goes into the cost of property, plant and equipment, capitalising borrowing costs on self-constructed assets, subsequent expenditure and significant parts, depreciation and changes in estimates, the revaluation model and disposals, and government grants.
+
+By the end you should be able to:
+- Calculate the initial cost of property, plant and equipment
+- Capitalise borrowing costs on self-constructed assets
+- Distinguish capital from revenue expenditure and depreciate significant parts
+- Calculate depreciation and account for changes in estimates
+- Account for revaluations and disposals
+- Apply IAS 20 to government grants
+
+Chapters:
+0:00 Introduction
+1:02 Warm-up
+1:48 2.1 The cost of property, plant and equipment
+6:01 2.2 Self-constructed assets and borrowing costs
+10:03 2.3 Subsequent expenditure and significant parts
+13:37 2.4 Depreciation and changes in estimates
+17:29 2.5 Revaluation and disposal
+21:16 2.6 Government grants
+25:03 Case study
+27:44 Exam practice
+29:22 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-reporting/lecture-02.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-reporting/
+Syllabus areas: B1a–B1e, B11a
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FR, Financial Reporting, Property, plant and equipment, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 3
+------------------------------------------------------------
+Video file: ACCA-FR-Lecture-03.mp4
+Thumbnail: ACCA-FR-Lecture-03-thumbnail.jpg
+Subtitles: ACCA-FR-Lecture-03.srt
+Title: ACCA FR Lecture 3: Investment property and intangibles | Financial Reporting
+Description:
+IAS 40 and IAS 38: what makes a property an investment property, the fair value and cost models and transfers, the definition and recognition of intangible assets, purchased and internally generated intangibles, goodwill, research and development, and amortisation.
+
+By the end you should be able to:
+- Explain why investment property is treated differently from PPE
+- Apply the fair value and cost models to investment property
+- Apply the definition and recognition criteria for intangible assets
+- Distinguish goodwill from other intangible assets
+- Account for research and development
+- Account for intangibles after recognition
+
+Chapters:
+0:00 Introduction
+1:02 Warm-up
+1:45 3.1 What is investment property?
+5:25 3.2 The fair value and cost models
+9:15 3.3 Intangible assets: definition and recognition
+12:55 3.4 Goodwill and other intangibles
+16:12 3.5 Research and development
+19:51 3.6 Amortisation and subsequent measurement
+23:30 Case study
+26:15 Exam practice
+27:29 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-reporting/lecture-03.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-reporting/
+Syllabus areas: B1f–B1g, B2a–B2e
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FR, Financial Reporting, Investment property and intangibles, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 4
+------------------------------------------------------------
+Video file: ACCA-FR-Lecture-04.mp4
+Thumbnail: ACCA-FR-Lecture-04-thumbnail.jpg
+Subtitles: ACCA-FR-Lecture-04.srt
+Title: ACCA FR Lecture 4: Impairment and assets held for sale | Financial Reporting
+Description:
+IAS 36 and IFRS 5: indicators of impairment, recoverable amount as the higher of fair value less costs of disposal and value in use, cash-generating units and allocating losses, reversals, non-current assets held for sale, and reporting discontinued operations.
+
+By the end you should be able to:
+- Identify indicators of impairment
+- Calculate recoverable amount and account for impairment losses
+- Explain cash-generating units and allocate impairment losses
+- Account for the reversal of an impairment loss
+- Classify and measure non-current assets held for sale
+- Present discontinued operations
+
+Chapters:
+0:00 Introduction
+1:02 Warm-up
+1:47 4.1 Indicators of impairment
+5:25 4.2 Recoverable amount and the impairment loss
+9:11 4.3 Cash-generating units and allocating losses
+13:18 4.4 Reversing an impairment
+16:30 4.5 Non-current assets held for sale
+20:31 4.6 Discontinued operations
+24:18 Case study
+27:08 Exam practice
+28:24 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-reporting/lecture-04.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-reporting/
+Syllabus areas: B3a–B3e, B9a–B9b
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FR, Financial Reporting, Impairment and assets held for sale, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 5
+------------------------------------------------------------
+Video file: ACCA-FR-Lecture-05.mp4
+Thumbnail: ACCA-FR-Lecture-05-thumbnail.jpg
+Subtitles: ACCA-FR-Lecture-05.srt
+Title: ACCA FR Lecture 5: Inventories, agriculture and foreign currency | Financial Reporting
+Description:
+IAS 2, IAS 41 and IAS 21: the cost of inventory and net realisable value, cost formulas, biological assets and agricultural produce at fair value less costs to sell, bearer plants, functional and presentation currency, and accounting for foreign currency transactions.
+
+By the end you should be able to:
+- Measure inventory at the lower of cost and net realisable value
+- Apply FIFO and weighted average cost formulas
+- Identify biological assets and bearer plants
+- Measure biological assets and agricultural produce
+- Explain functional and presentation currency
+- Account for foreign currency transactions
+
+Chapters:
+0:00 Introduction
+1:04 Warm-up
+1:49 5.1 The cost of inventory and net realisable value
+6:08 5.2 Cost formulas
+10:09 5.3 Biological assets and bearer plants
+13:46 5.4 Agricultural produce at harvest
+17:46 5.5 Functional and presentation currency
+21:11 5.6 Foreign currency transactions
+25:16 Case study
+28:05 Exam practice
+29:37 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-reporting/lecture-05.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-reporting/
+Syllabus areas: B4a–B4b, B12a–B12b
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FR, Financial Reporting, Inventories, agriculture and foreign currency, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 6
+------------------------------------------------------------
+Video file: ACCA-FR-Lecture-06.mp4
+Thumbnail: ACCA-FR-Lecture-06-thumbnail.jpg
+Subtitles: ACCA-FR-Lecture-06.srt
+Title: ACCA FR Lecture 6: Financial instruments | Financial Reporting
+Description:
+IAS 32 and IFRS 9: why a standard is needed, financial assets and liabilities, debt or equity, liabilities at amortised cost using the effective interest method, convertible debt, classifying and measuring financial assets at amortised cost, FVOCI and FVTPL, and factoring of receivables.
+
+By the end you should be able to:
+- Explain the need for a financial instruments standard
+- Define financial assets and financial liabilities
+- Distinguish debt from equity
+- Account for liabilities at amortised cost
+- Account for convertible debt
+- Classify and measure financial assets and account for factoring
+
+Chapters:
+0:00 Introduction
+1:02 Warm-up
+1:46 6.1 What is a financial instrument?
+5:28 6.2 Debt or equity?
+9:15 6.3 Financial liabilities at amortised cost
+13:15 6.4 Convertible debt
+17:07 6.5 Classifying and measuring financial assets
+21:14 6.6 Factoring receivables
+24:46 Case study
+27:36 Exam practice
+28:56 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-reporting/lecture-06.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-reporting/
+Syllabus areas: B5a–B5f
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FR, Financial Reporting, Financial instruments, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 7
+------------------------------------------------------------
+Video file: ACCA-FR-Lecture-07.mp4
+Thumbnail: ACCA-FR-Lecture-07-thumbnail.jpg
+Subtitles: ACCA-FR-Lecture-07.srt
+Title: ACCA FR Lecture 7: Leases | Financial Reporting
+Description:
+IFRS 16 for lessees: identifying a lease, measuring the lease liability and right-of-use asset, interest and depreciation, splitting the liability between current and non-current, the short-term and low-value exemptions, and sale and leaseback at fair value.
+
+By the end you should be able to:
+- Identify a lease
+- Measure the lease liability and right-of-use asset
+- Account for interest and depreciation
+- Split the lease liability into current and non-current
+- Apply the short-term and low-value exemptions
+- Account for a sale and leaseback at fair value
+
+Chapters:
+0:00 Introduction
+1:04 Warm-up
+1:52 7.1 What is a lease?
+5:23 7.2 Initial measurement
+9:17 7.3 Subsequent measurement
+13:13 7.4 Current and non-current liability
+17:19 7.5 Short-term and low-value leases
+20:50 7.6 Sale and leaseback
+24:42 Case study
+27:36 Exam practice
+29:13 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-reporting/lecture-07.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-reporting/
+Syllabus areas: B6a–B6c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FR, Financial Reporting, Leases, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 8
+------------------------------------------------------------
+Video file: ACCA-FR-Lecture-08.mp4
+Thumbnail: ACCA-FR-Lecture-08-thumbnail.jpg
+Subtitles: ACCA-FR-Lecture-08.srt
+Title: ACCA FR Lecture 8: Provisions and events after the reporting period | Financial Reporting
+Description:
+IAS 37 and IAS 10: why provisions need a standard, legal and constructive obligations, when to recognise a provision and how to measure it, contingent liabilities and assets, warranties, onerous contracts, decommissioning and restructuring, and adjusting and non-adjusting events after the reporting period.
+
+By the end you should be able to:
+- Explain why a standard on provisions is needed
+- Distinguish legal from constructive obligations
+- Recognise and measure provisions
+- Account for contingent liabilities and contingent assets
+- Apply IAS 37 to warranties, onerous contracts, decommissioning and restructuring
+- Distinguish adjusting from non-adjusting events
+
+Chapters:
+0:00 Introduction
+0:57 Warm-up
+1:46 8.1 Provisions: why a standard and when to recognise
+5:17 8.2 Legal and constructive obligations
+9:06 8.3 Measuring provisions
+12:53 8.4 Contingent liabilities and assets
+16:26 8.5 Warranties, onerous contracts, decommissioning and restructuring
+20:42 8.6 Events after the reporting period
+24:27 Case study
+27:12 Exam practice
+28:31 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-reporting/lecture-08.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-reporting/
+Syllabus areas: B7a–B7g
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FR, Financial Reporting, Provisions and events after the reporting period, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 9
+------------------------------------------------------------
+Video file: ACCA-FR-Lecture-09.mp4
+Thumbnail: ACCA-FR-Lecture-09-thumbnail.jpg
+Subtitles: ACCA-FR-Lecture-09.srt
+Title: ACCA FR Lecture 9: Tax, reporting performance and EPS | Financial Reporting
+Description:
+IAS 12, IAS 8, IAS 33 and IFRS S1: current tax and over- or under-provisions, temporary differences and deferred tax, material items, changes in policies and estimates and prior period errors, basic EPS with bonus, full price and rights issues, diluted EPS, and the core content of IFRS S1.
+
+By the end you should be able to:
+- Account for current tax and over- or under-provisions
+- Explain temporary differences and calculate deferred tax
+- Account for policy changes, estimates, errors and material items
+- Calculate basic EPS with bonus, full price and rights issues
+- Calculate diluted EPS for convertibles and options
+- Describe the objective, scope and core content of IFRS S1
+
+Chapters:
+0:00 Introduction
+1:08 Warm-up
+2:05 9.1 Current tax
+6:06 9.2 Deferred tax
+10:10 9.3 Policies, estimates, errors and material items
+14:09 9.4 Basic earnings per share
+18:15 9.5 Diluted earnings per share
+22:06 9.6 IFRS S1: sustainability-related disclosures
+25:17 Case study
+28:12 Exam practice
+29:39 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-reporting/lecture-09.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-reporting/
+Syllabus areas: B8a–B8c, B9c–B9f
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FR, Financial Reporting, Tax, reporting performance and EPS, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 10
+------------------------------------------------------------
+Video file: ACCA-FR-Lecture-10.mp4
+Thumbnail: ACCA-FR-Lecture-10-thumbnail.jpg
+Subtitles: ACCA-FR-Lecture-10.srt
+Title: ACCA FR Lecture 10: Revenue | Financial Reporting
+Description:
+IFRS 15: the five steps, performance obligations and allocating the transaction price, revenue over time or at a point in time, measuring progress and preparing extracts for contracts, contract costs, and principal and agent, repurchase, bill-and-hold and consignment arrangements.
+
+By the end you should be able to:
+- Apply the five steps of IFRS 15
+- Identify performance obligations and allocate the transaction price
+- Decide whether revenue is recognised over time or at a point in time
+- Measure progress and prepare extracts for contracts
+- Account for the costs of obtaining and fulfilling contracts
+- Account for principal and agent, repurchase, bill-and-hold and consignment arrangements
+
+Chapters:
+0:00 Introduction
+1:06 Warm-up
+1:50 10.1 The five steps of IFRS 15
+5:52 10.2 Performance obligations and allocating the price
+9:48 10.3 Over time or at a point in time?
+13:33 10.4 Measuring progress: the pressing plant
+17:40 10.5 Contract costs
+21:24 10.6 Principal or agent, and special arrangements
+25:21 Case study
+28:07 Exam practice
+29:29 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-reporting/lecture-10.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-reporting/
+Syllabus areas: B10a–B10f
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FR, Financial Reporting, Revenue, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 11
+------------------------------------------------------------
+Video file: ACCA-FR-Lecture-11.mp4
+Thumbnail: ACCA-FR-Lecture-11-thumbnail.jpg
+Subtitles: ACCA-FR-Lecture-11.srt
+Title: ACCA FR Lecture 11: Single-entity financial statements | Financial Reporting
+Description:
+IAS 1 and IAS 7: the structure of the statement of financial position and the statement of profit or loss and other comprehensive income, the statement of changes in equity, a method for working from a trial balance with year-end adjustments, and the statement of cash flows using the indirect method.
+
+By the end you should be able to:
+- Prepare a statement of financial position under IAS 1
+- Prepare a statement of profit or loss and other comprehensive income
+- Prepare and explain a statement of changes in equity
+- Work from a trial balance with year-end adjustments
+- Calculate cash flows from operating activities by the indirect method
+- Calculate investing and financing cash flows
+
+Chapters:
+0:00 Introduction
+1:04 Warm-up
+1:54 11.1 The statement of financial position
+5:40 11.2 Profit or loss and other comprehensive income
+9:36 11.3 The statement of changes in equity
+13:18 11.4 From trial balance to statements
+17:23 11.5 Cash flows from operating activities
+20:56 11.6 Investing and financing cash flows
+24:47 Case study
+27:39 Exam practice
+29:02 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-reporting/lecture-11.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-reporting/
+Syllabus areas: D1a–D1c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FR, Financial Reporting, Single-entity financial statements, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 12
+------------------------------------------------------------
+Video file: ACCA-FR-Lecture-12.mp4
+Thumbnail: ACCA-FR-Lecture-12-thumbnail.jpg
+Subtitles: ACCA-FR-Lecture-12.srt
+Title: ACCA FR Lecture 12: Groups and the consolidated SOFP | Financial Reporting
+Description:
+IFRS 10 and IFRS 3: the group as a single economic unit, control and subsidiaries, when consolidated statements are needed, fair values in a business combination, goodwill with non-controlling interest at fair value or proportionate share, fair value adjustments, post-acquisition reserves, goodwill impairment and bargain purchases.
+
+By the end you should be able to:
+- Describe a group and apply the definition of a subsidiary
+- Explain why group accounts are needed and the principles of consolidation
+- Calculate goodwill and non-controlling interest
+- Make fair value adjustments at acquisition
+- Prepare a consolidated statement of financial position
+- Account for goodwill impairment and bargain purchases
+
+Chapters:
+0:00 Introduction
+1:05 Warm-up
+1:58 12.1 Groups, control and subsidiaries
+5:58 12.2 Why consolidate, and the principles
+9:40 12.3 Goodwill and non-controlling interest
+14:03 12.4 Fair value adjustments
+18:07 12.5 Post-acquisition reserves and the consolidated SOFP
+22:07 12.6 Goodwill impairment and bargain purchases
+25:51 Case study
+28:54 Exam practice
+30:25 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-reporting/lecture-12.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-reporting/
+Syllabus areas: A4a–A4h, D2a, D2c, D2e–D2h
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FR, Financial Reporting, Groups and the consolidated SOFP, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 13
+------------------------------------------------------------
+Video file: ACCA-FR-Lecture-13.mp4
+Thumbnail: ACCA-FR-Lecture-13-thumbnail.jpg
+Subtitles: ACCA-FR-Lecture-13.srt
+Title: ACCA FR Lecture 13: Group profit or loss and associates | Financial Reporting
+Description:
+The consolidated statement of profit or loss and OCI, acquisitions part-way through the year, intra-group trading and unrealised profit in inventory, intra-group transfers of non-current assets and dividends, associates and the equity method, and disposing of a subsidiary.
+
+By the end you should be able to:
+- Prepare a consolidated statement of profit or loss and OCI
+- Account for acquisitions part-way through the year
+- Eliminate intra-group trading and unrealised profit in inventory
+- Account for intra-group asset transfers and dividends
+- Account for associates using the equity method
+- Account for the disposal of a subsidiary
+
+Chapters:
+0:00 Introduction
+1:03 Warm-up
+1:49 13.1 The consolidated statement of profit or loss
+5:45 13.2 Intra-group trading and unrealised profit
+9:34 13.3 Intra-group assets and dividends
+13:28 13.4 Associates and the equity method
+17:21 13.5 Associates in profit or loss
+21:01 13.6 Disposing of a subsidiary
+24:52 Case study
+27:36 Exam practice
+28:59 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-reporting/lecture-13.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-reporting/
+Syllabus areas: A4i, D2b, D2d, D2i
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FR, Financial Reporting, Group profit or loss and associates, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 14
+------------------------------------------------------------
+Video file: ACCA-FR-Lecture-14.mp4
+Thumbnail: ACCA-FR-Lecture-14-thumbnail.jpg
+Subtitles: ACCA-FR-Lecture-14.srt
+Title: ACCA FR Lecture 14: Analysing and interpreting financial statements | Financial Reporting
+Description:
+Profitability, liquidity, efficiency, gearing and investor ratios, interpreting them against prior years, competitors and industry averages, using cash flow and other information to advise stakeholders, the limitations of financial statements and of ratio analysis, and interpreting not-for-profit and public sector entities.
+
+By the end you should be able to:
+- Calculate and interpret profitability ratios
+- Calculate and interpret liquidity and efficiency ratios
+- Calculate and interpret gearing and investor ratios
+- Interpret financial statements and advise different stakeholders
+- Explain the limitations of financial statements and ratio analysis
+- Explain how not-for-profit and public sector entities are interpreted
+
+Chapters:
+0:00 Introduction
+1:04 Warm-up
+1:52 14.1 Profitability ratios
+5:43 14.2 Liquidity and efficiency ratios
+9:43 14.3 Gearing and investor ratios
+13:35 14.4 Interpreting performance and advising stakeholders
+17:13 14.5 Limitations of financial statements and ratios
+21:04 14.6 Not-for-profit and public sector entities
+24:30 Case study
+27:29 Exam practice
+28:47 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-reporting/lecture-14.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-reporting/
+Syllabus areas: C1a–C4a
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FR, Financial Reporting, Analysing and interpreting financial statements, ACCA exam, accounting
+

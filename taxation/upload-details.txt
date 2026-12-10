@@ -1,0 +1,566 @@
+ACCA TX Taxation (UK): full lectures for YouTube
+============================================================
+
+HOW TO UPLOAD (YouTube Studio)
+1. Create the playlist first: Content > Playlists > New playlist. Title and description below. Visibility: Public.
+2. Upload: Create > Upload videos, select all 14 .mp4 files from this release at once.
+3. For each video: paste the Title and Description below, add the thumbnail (Thumbnail > Upload file > the matching -thumbnail.jpg), pick the playlist, choose 'No, it's not made for kids'.
+4. Subtitles: on the Video elements step, Add subtitles > Upload file > With timing > the matching .srt (language English).
+5. Visibility: Public. Chapters appear automatically from the timestamps in the description.
+6. Send the playlist link (and video links) back so they can be embedded on the lecture pages.
+
+------------------------------------------------------------
+PLAYLIST
+------------------------------------------------------------
+Title: ACCA TX Taxation (UK) (full lectures)
+Description:
+Free full narrated lectures for UK taxation for the ACCA Taxation (TX-UK) exam. 14 lectures following the ACCA syllabus, each with six two-minute microteach videos, slides and interactive exercises on the course site.
+Course site: https://andrewprimmer.com/teaching/acca/taxation/
+Independent study material; not produced or endorsed by ACCA.
+
+------------------------------------------------------------
+LECTURE 1
+------------------------------------------------------------
+Video file: ACCA-TX-Lecture-01.mp4
+Thumbnail: ACCA-TX-Lecture-01-thumbnail.jpg
+Subtitles: ACCA-TX-Lecture-01.srt
+Title: ACCA TX Lecture 1: The UK tax system | Taxation (UK)
+Description:
+Why governments tax, direct and indirect taxes, the sources of UK tax law and HMRC, tax avoidance and evasion, the GAAR and the ethical duties of a tax adviser, the statutory residence test, and the income tax computation: total income, the personal allowance and its taper, the marriage allowance and the tax bands.
+
+By the end you should be able to:
+- Explain why governments tax and distinguish direct from indirect taxes
+- Describe the sources of UK tax law and the role of HMRC
+- Distinguish tax avoidance from evasion and explain the GAAR and an adviser's ethical duties
+- Apply the statutory residence test
+- Lay out an income tax computation with three types of income
+- Calculate the personal allowance and income tax payable
+
+Chapters:
+0:00 Introduction
+1:15 Warm-up
+2:11 1.1 Why we tax and how the UK system works
+6:15 1.2 Avoidance, evasion and ethics
+10:44 1.3 Residence
+14:24 1.4 The income tax computation
+17:42 1.5 The personal allowance
+21:25 1.6 Tax bands and tax payable
+25:06 Case study
+28:09 Exam practice
+29:43 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/taxation/lecture-01.html
+Full course: https://andrewprimmer.com/teaching/acca/taxation/
+Syllabus areas: A1a–A2g, B1a, B5a–B5d
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA TX, Taxation (UK), The UK tax system, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 2
+------------------------------------------------------------
+Video file: ACCA-TX-Lecture-02.mp4
+Thumbnail: ACCA-TX-Lecture-02-thumbnail.jpg
+Subtitles: ACCA-TX-Lecture-02.srt
+Title: ACCA TX Lecture 2: Savings, dividends and property | Taxation (UK)
+Description:
+The starting rate for savings, the savings and dividend allowances and dividend rates, a full three-column computation, property business profits under the cash basis, rent-a-room and the property allowance, the finance costs restriction, lease premiums and property losses, ISAs, qualifying interest, Gift Aid, the child benefit charge and jointly owned property.
+
+By the end you should be able to:
+- Apply the starting rate and savings allowance to savings income
+- Tax dividends using the dividend allowance and rates
+- Prepare a three-column income tax computation
+- Calculate property business profits and apply rent-a-room and the property allowance
+- Apply the finance costs restriction and tax lease premiums
+- Explain ISAs, qualifying interest, Gift Aid, the child benefit charge and joint property
+
+Chapters:
+0:00 Introduction
+1:02 Warm-up
+1:41 2.1 Savings income
+5:14 2.2 Dividend income
+8:36 2.3 Margaret's three-column computation
+12:43 2.4 Property income
+16:06 2.5 Finance costs, premiums and losses
+19:39 2.6 Reliefs, ISAs and the child benefit charge
+23:35 Case study
+26:19 Exam practice
+28:02 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/taxation/lecture-02.html
+Full course: https://andrewprimmer.com/teaching/acca/taxation/
+Syllabus areas: B4a–B4i, B5e–B5h
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA TX, Taxation (UK), Savings, dividends and property, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 3
+------------------------------------------------------------
+Video file: ACCA-TX-Lecture-03.mp4
+Thumbnail: ACCA-TX-Lecture-03-thumbnail.jpg
+Subtitles: ACCA-TX-Lecture-03.srt
+Title: ACCA TX Lecture 3: Employment income | Taxation (UK)
+Description:
+Employment or self-employment, the receipts basis, allowable deductions and travel, approved mileage allowances, company cars and fuel, vans, living accommodation, beneficial loans, assets lent and transferred, exempt benefits, PAYE, payrolling, the P11D and real-time information penalties.
+
+By the end you should be able to:
+- Distinguish employment from self-employment
+- Apply the receipts basis to employment income
+- Identify allowable deductions, including travel and mileage
+- Calculate car and fuel benefits
+- Calculate accommodation, loan and asset benefits and identify exempt benefits
+- Explain PAYE, the P11D, payrolling and RTI penalties
+
+Chapters:
+0:00 Introduction
+0:52 Warm-up
+1:33 3.1 Employed or self-employed?
+5:19 3.2 Deductions, travel and mileage
+8:53 3.3 Company cars and fuel
+12:50 3.4 Accommodation and loans
+16:57 3.5 Other benefits and exemptions
+20:10 3.6 PAYE, P11D and payrolling
+23:38 Case study
+26:21 Exam practice
+27:56 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/taxation/lecture-03.html
+Full course: https://andrewprimmer.com/teaching/acca/taxation/
+Syllabus areas: B2a–B2h
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA TX, Taxation (UK), Employment income, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 4
+------------------------------------------------------------
+Video file: ACCA-TX-Lecture-04.mp4
+Thumbnail: ACCA-TX-Lecture-04-thumbnail.jpg
+Subtitles: ACCA-TX-Lecture-04.srt
+Title: ACCA TX Lecture 4: Trading profits | Taxation (UK)
+Description:
+The badges of trade and the trading allowance, adjusting accounting profit for tax, the main disallowable and allowable expenses, goods taken for own use, a full adjustment of profit for Teme Valley Cider, the cash basis and simplified expenses, and relief for pre-trading expenditure.
+
+By the end you should be able to:
+- Apply the badges of trade and the trading allowance
+- Lay out an adjustment of profit
+- Distinguish revenue from capital expenditure
+- Identify disallowable expenses, including entertaining, gifts and private use
+- Explain the cash basis and simplified expenses
+- Apply relief for pre-trading expenditure
+
+Chapters:
+0:00 Introduction
+1:00 Warm-up
+1:43 4.1 The badges of trade
+4:58 4.2 Adjusting profit for tax
+8:13 4.3 Disallowable expenses
+11:34 4.4 Ellie's adjustment of profit
+14:45 4.5 The cash basis
+17:59 4.6 Pre-trading expenditure
+20:27 Case study
+22:52 Exam practice
+24:16 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/taxation/lecture-04.html
+Full course: https://andrewprimmer.com/teaching/acca/taxation/
+Syllabus areas: B3a–B3e
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA TX, Taxation (UK), Trading profits, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 5
+------------------------------------------------------------
+Video file: ACCA-TX-Lecture-05.mp4
+Thumbnail: ACCA-TX-Lecture-05-thumbnail.jpg
+Subtitles: ACCA-TX-Lecture-05.srt
+Title: ACCA TX Lecture 5: Capital allowances | Taxation (UK)
+Description:
+What counts as plant and machinery, the annual investment allowance, the main and special rate pools and writing down allowances, disposals and balancing adjustments, cars and private use assets, a full computation for Teme Valley Cider, short-life assets and periods that aren't twelve months, the structures and buildings allowance, and full expensing for companies.
+
+By the end you should be able to:
+- Identify plant and machinery and special rate items
+- Apply the AIA and writing down allowances
+- Calculate balancing allowances and charges
+- Treat cars and private use assets
+- Apply short-life asset elections and adjust for short periods
+- Calculate the SBA and explain full expensing for companies
+
+Chapters:
+0:00 Introduction
+0:58 Warm-up
+1:40 5.1 What qualifies, and the AIA
+5:08 5.2 Pools and writing down allowances
+8:17 5.3 Cars and private use
+11:38 5.4 Teme Valley Cider's computation
+14:46 5.5 Short-life assets and short periods
+17:59 5.6 Buildings and full expensing
+21:28 Case study
+23:38 Exam practice
+25:15 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/taxation/lecture-05.html
+Full course: https://andrewprimmer.com/teaching/acca/taxation/
+Syllabus areas: B3h, E2c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA TX, Taxation (UK), Capital allowances, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 6
+------------------------------------------------------------
+Video file: ACCA-TX-Lecture-06.mp4
+Thumbnail: ACCA-TX-Lecture-06-thumbnail.jpg
+Subtitles: ACCA-TX-Lecture-06.srt
+Title: ACCA TX Lecture 6: Basis periods, partnerships and losses | Taxation (UK)
+Description:
+The tax year basis of assessment, profits on commencement and cessation, choosing an accounting date, partnership profit shares and changes in partners, LLPs, and relief for trading losses: against total income and gains, carried forward, in the early years, and on cessation, with how to choose the best claim.
+
+By the end you should be able to:
+- Apply the tax year basis to profits on commencement
+- Tax profits on cessation and advise on an accounting date
+- Allocate partnership profits, including changes in partners and ratios
+- Relieve trading losses against total income and gains, or carry them forward
+- Apply early years and terminal loss relief
+- Choose the best loss relief for individuals and partners
+
+Chapters:
+0:00 Introduction
+0:53 Warm-up
+1:34 6.1 The tax year basis
+5:19 6.2 Cessation and choosing an accounting date
+8:21 6.3 Partnerships
+11:56 6.4 Trading losses: the main reliefs
+15:30 6.5 Early years and terminal losses
+18:34 6.6 Choosing the best loss relief
+21:31 Case study
+24:25 Exam practice
+25:55 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/taxation/lecture-06.html
+Full course: https://andrewprimmer.com/teaching/acca/taxation/
+Syllabus areas: B3a, B3f–B3g, B3i–B3j
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA TX, Taxation (UK), Basis periods, partnerships and losses, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 7
+------------------------------------------------------------
+Video file: ACCA-TX-Lecture-07.mp4
+Thumbnail: ACCA-TX-Lecture-07-thumbnail.jpg
+Subtitles: ACCA-TX-Lecture-07.srt
+Title: ACCA TX Lecture 7: Pensions, NIC and planning | Taxation (UK)
+Description:
+Class 1 national insurance for employees and employers, the employment allowance and Class 1A, Class 2 and Class 4 for the self-employed, tax relief for personal and occupational pension contributions, the annual allowance, its carry forward and taper, and basic income tax planning for couples and owner-managers.
+
+By the end you should be able to:
+- Calculate employee and employer Class 1 NIC
+- Apply the employment allowance and calculate Class 1A
+- Calculate Class 4 NIC and explain the Class 2 position
+- Explain tax relief for personal and occupational pension contributions
+- Apply the annual allowance, carry forward and taper
+- Suggest basic income tax planning for couples and high earners
+
+Chapters:
+0:00 Introduction
+0:57 Warm-up
+1:38 7.1 Class 1 NIC
+5:09 7.2 Employment allowance and Class 1A
+8:14 7.3 NIC for the self-employed
+11:28 7.4 Tax relief for pension contributions
+14:56 7.5 The annual allowance
+18:31 7.6 Basic income tax planning
+22:09 Case study
+24:48 Exam practice
+26:22 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/taxation/lecture-07.html
+Full course: https://andrewprimmer.com/teaching/acca/taxation/
+Syllabus areas: B6a–B6b, B7a–B7c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA TX, Taxation (UK), Pensions, NIC and planning, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 8
+------------------------------------------------------------
+Video file: ACCA-TX-Lecture-08.mp4
+Thumbnail: ACCA-TX-Lecture-08-thumbnail.jpg
+Subtitles: ACCA-TX-Lecture-08.srt
+Title: ACCA TX Lecture 8: Capital gains for individuals | Taxation (UK)
+Description:
+Chargeable persons, disposals and assets, exempt assets, the basic gain computation, capital losses and the annual exempt amount, spouses, rates and payment including the 60-day rule, part disposals, damaged and destroyed assets, chattels and wasting assets, and private residence relief.
+
+By the end you should be able to:
+- Identify chargeable persons, disposals and assets
+- Compute a chargeable gain and apply losses and the annual exempt amount
+- Calculate CGT at 18% and 24% and state payment dates
+- Apply the part disposal formula and rules for damaged and destroyed assets
+- Apply the chattel and wasting asset rules
+- Calculate private residence relief
+
+Chapters:
+0:00 Introduction
+0:54 Warm-up
+1:35 8.1 Scope of capital gains tax
+4:49 8.2 Computing a gain, losses and spouses
+8:06 8.3 Rates and payment
+11:34 8.4 Part disposals, damage and destruction
+14:45 8.5 Chattels and wasting assets
+17:56 8.6 Private residence relief
+21:43 Case study
+24:28 Exam practice
+26:10 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/taxation/lecture-08.html
+Full course: https://andrewprimmer.com/teaching/acca/taxation/
+Syllabus areas: C1a–C3c, C5a
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA TX, Taxation (UK), Capital gains for individuals, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 9
+------------------------------------------------------------
+Video file: ACCA-TX-Lecture-09.mp4
+Thumbnail: ACCA-TX-Lecture-09-thumbnail.jpg
+Subtitles: ACCA-TX-Lecture-09.srt
+Title: ACCA TX Lecture 9: Shares and CGT reliefs | Taxation (UK)
+Description:
+Valuing quoted shares, the share matching rules and the share pool, bonus and rights issues, takeovers and reorganisations, business asset disposal relief and investors' relief, gift holdover relief, rollover relief, and basic CGT planning.
+
+By the end you should be able to:
+- Value quoted shares and apply the matching rules
+- Calculate gains using the share pool
+- Deal with bonus issues, rights issues and takeovers
+- Apply business asset disposal relief and investors' relief
+- Calculate gift holdover relief, including the restriction for non-business assets
+- Apply rollover relief and suggest basic CGT planning
+
+Chapters:
+0:00 Introduction
+0:55 Warm-up
+1:34 9.1 Matching rules for shares
+4:26 9.2 The share pool
+7:00 9.3 Bonus issues, rights issues and takeovers
+10:36 9.4 Business asset disposal relief
+14:38 9.5 Gift holdover relief
+17:59 9.6 Rollover relief and CGT planning
+21:37 Case study
+24:43 Exam practice
+26:20 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/taxation/lecture-09.html
+Full course: https://andrewprimmer.com/teaching/acca/taxation/
+Syllabus areas: C4a–C4e, C5b–C5c, C6a–C6b
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA TX, Taxation (UK), Shares and CGT reliefs, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 10
+------------------------------------------------------------
+Video file: ACCA-TX-Lecture-10.mp4
+Thumbnail: ACCA-TX-Lecture-10-thumbnail.jpg
+Subtitles: ACCA-TX-Lecture-10.srt
+Title: ACCA TX Lecture 10: Inheritance tax | Taxation (UK)
+Description:
+Who is chargeable, transfers of value and diminution in value, potentially exempt and chargeable lifetime transfers, the exemptions, lifetime tax and the seven-year accumulation, death tax on lifetime gifts with taper relief, the death estate, the residence nil rate band and transfers of unused bands between spouses, payment and basic IHT planning.
+
+By the end you should be able to:
+- Identify chargeable persons and transfers of value, including diminution in value
+- Distinguish exempt transfers, PETs and CLTs
+- Apply the lifetime exemptions
+- Calculate lifetime tax on CLTs with the seven-year accumulation
+- Calculate death tax on lifetime gifts with taper relief, and IHT on the death estate
+- Apply the residence nil rate band and transferable bands, and state payment dates
+
+Chapters:
+0:00 Introduction
+0:59 Warm-up
+1:44 10.1 Transfers of value
+5:25 10.2 Exemptions
+8:46 10.3 Lifetime tax on CLTs
+12:07 10.4 Death tax on lifetime gifts
+15:43 10.5 The death estate
+19:09 10.6 Payment and planning
+22:15 Case study
+25:00 Exam practice
+26:53 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/taxation/lecture-10.html
+Full course: https://andrewprimmer.com/teaching/acca/taxation/
+Syllabus areas: D1a–D4a
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA TX, Taxation (UK), Inheritance tax, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 11
+------------------------------------------------------------
+Video file: ACCA-TX-Lecture-11.mp4
+Thumbnail: ACCA-TX-Lecture-11-thumbnail.jpg
+Subtitles: ACCA-TX-Lecture-11.srt
+Title: ACCA TX Lecture 11: Corporation tax | Taxation (UK)
+Description:
+Company residence, accounting periods and financial years, the taxable total profits pro forma, adjusting a company's trading profit, loan relationships and qualifying charitable donations, a full computation for Marsh Fruit Farms Ltd, the small profits and main rates, marginal relief, augmented profits and associated companies, and long periods of account.
+
+By the end you should be able to:
+- Determine company residence and accounting periods
+- Lay out taxable total profits
+- Adjust a company's trading profit
+- Treat interest under the loan relationship rules and QCDs
+- Calculate corporation tax with marginal relief and associated companies
+- Split a long period of account into accounting periods
+
+Chapters:
+0:00 Introduction
+1:00 Warm-up
+1:43 11.1 Scope: residence and accounting periods
+5:00 11.2 Taxable total profits
+8:13 11.3 Adjusting a company's trading profit
+11:35 11.4 Marsh Fruit Farms' taxable total profits
+14:44 11.5 Rates, marginal relief and associates
+18:03 11.6 Long periods of account
+21:23 Case study
+23:50 Exam practice
+25:17 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/taxation/lecture-11.html
+Full course: https://andrewprimmer.com/teaching/acca/taxation/
+Syllabus areas: E1a–E1c, E2a–E2d, E2h–E2j, E4a
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA TX, Taxation (UK), Corporation tax, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 12
+------------------------------------------------------------
+Video file: ACCA-TX-Lecture-12.mp4
+Thumbnail: ACCA-TX-Lecture-12-thumbnail.jpg
+Subtitles: ACCA-TX-Lecture-12.srt
+Title: ACCA TX Lecture 12: Company losses, gains and groups | Taxation (UK)
+Description:
+Relief for a company's trading losses in the current period, by carry back and carry forward, and on cessation, choosing the best relief, chargeable gains for companies with indexation to December 2017, capital losses, the matching rules and pool for company shareholdings, rollover relief, 75% group relief and chargeable gains groups.
+
+By the end you should be able to:
+- Relieve a company's trading losses in the current period, by carry back and carry forward
+- Choose the best loss relief for a company
+- Calculate a company's chargeable gain with indexation
+- Apply the company share matching rules and the pool
+- Apply group relief in a 75% group
+- Use a chargeable gains group: transfers, reallocation and rollover
+
+Chapters:
+0:00 Introduction
+0:55 Warm-up
+1:37 12.1 Company trading losses
+4:52 12.2 Choosing a company's loss relief
+7:28 12.3 Chargeable gains for companies
+10:30 12.4 Company shareholdings
+13:43 12.5 Group relief
+17:12 12.6 Chargeable gains groups
+20:17 Case study
+22:59 Exam practice
+24:31 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/taxation/lecture-12.html
+Full course: https://andrewprimmer.com/teaching/acca/taxation/
+Syllabus areas: E2e–E2g, E3a–E3g, E5a–E5b
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA TX, Taxation (UK), Company losses, gains and groups, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 13
+------------------------------------------------------------
+Video file: ACCA-TX-Lecture-13.mp4
+Thumbnail: ACCA-TX-Lecture-13-thumbnail.jpg
+Subtitles: ACCA-TX-Lecture-13.srt
+Title: ACCA TX Lecture 13: VAT | Taxation (UK)
+Description:
+Compulsory and voluntary registration and deregistration, pre-registration input VAT, the tax point and VAT invoices, standard, reduced, zero-rated and exempt supplies, recoverable and irrecoverable input VAT, impairment loss relief, returns, Making Tax Digital and penalties, imports, exports and services from abroad, transfers of a going concern, VAT groups, and the cash accounting, annual accounting and flat rate schemes.
+
+By the end you should be able to:
+- Apply the compulsory registration tests and decide on voluntary registration
+- Recover pre-registration input VAT and fix the tax point
+- Distinguish standard, reduced, zero-rated and exempt supplies and blocked input VAT
+- Calculate a VAT return and apply the penalty regime
+- Treat imports, exports, overseas services, TOGCs and VAT groups
+- Explain the cash, annual accounting and flat rate schemes
+
+Chapters:
+0:00 Introduction
+0:53 Warm-up
+1:37 13.1 Registering for VAT
+5:35 13.2 Pre-registration VAT and the tax point
+9:23 13.3 Rates of VAT and input tax
+12:44 13.4 VAT returns and penalties
+16:22 13.5 Overseas, going concerns and groups
+19:14 13.6 VAT special schemes
+22:12 Case study
+24:58 Exam practice
+26:42 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/taxation/lecture-13.html
+Full course: https://andrewprimmer.com/teaching/acca/taxation/
+Syllabus areas: F1a–F3a
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA TX, Taxation (UK), VAT, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 14
+------------------------------------------------------------
+Video file: ACCA-TX-Lecture-14.mp4
+Thumbnail: ACCA-TX-Lecture-14-thumbnail.jpg
+Subtitles: ACCA-TX-Lecture-14.srt
+Title: ACCA TX Lecture 14: Self-assessment, payments and penalties | Taxation (UK)
+Description:
+Notifying chargeability, filing dates and records for individuals and companies, payments on account and balancing payments, corporation tax payment dates and quarterly instalments for large companies, compliance checks, discovery assessments and appeals, interest and penalties for late notification, late filing, late payment and errors, and the Marsh family's tax calendar.
+
+By the end you should be able to:
+- State notification, filing and record-keeping deadlines for individuals and companies
+- Calculate payments on account and balancing payments
+- Apply corporation tax payment dates and quarterly instalments
+- Explain compliance checks, discovery assessments and appeals
+- Calculate penalties for errors, late filing and late payment
+- Assemble a family's full tax calendar
+
+Chapters:
+0:00 Introduction
+0:50 Warm-up
+1:34 14.1 Notifying and filing
+5:05 14.2 Paying income tax and CGT
+8:51 14.3 Paying corporation tax
+12:02 14.4 Compliance checks, discovery and appeals
+15:09 14.5 Penalties
+18:43 14.6 The Marsh family's tax calendar
+21:53 Case study
+24:39 Exam practice
+26:05 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/taxation/lecture-14.html
+Full course: https://andrewprimmer.com/teaching/acca/taxation/
+Syllabus areas: A3a–A6a
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA TX, Taxation (UK), Self-assessment, payments and penalties, ACCA exam, accounting
+

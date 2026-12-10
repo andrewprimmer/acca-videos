@@ -1,0 +1,566 @@
+ACCA FM Financial Management: full lectures for YouTube
+============================================================
+
+HOW TO UPLOAD (YouTube Studio)
+1. Create the playlist first: Content > Playlists > New playlist. Title and description below. Visibility: Public.
+2. Upload: Create > Upload videos, select all 14 .mp4 files from this release at once.
+3. For each video: paste the Title and Description below, add the thumbnail (Thumbnail > Upload file > the matching -thumbnail.jpg), pick the playlist, choose 'No, it's not made for kids'.
+4. Subtitles: on the Video elements step, Add subtitles > Upload file > With timing > the matching .srt (language English).
+5. Visibility: Public. Chapters appear automatically from the timestamps in the description.
+6. Send the playlist link (and video links) back so they can be embedded on the lecture pages.
+
+------------------------------------------------------------
+PLAYLIST
+------------------------------------------------------------
+Title: ACCA FM Financial Management (full lectures)
+Description:
+Free full narrated lectures for financial management for the ACCA Financial Management exam. 14 lectures following the ACCA syllabus, each with six two-minute microteach videos, slides and interactive exercises on the course site.
+Course site: https://andrewprimmer.com/teaching/acca/financial-management/
+Independent study material; not produced or endorsed by ACCA.
+
+------------------------------------------------------------
+LECTURE 1
+------------------------------------------------------------
+Video file: ACCA-FM-Lecture-01.mp4
+Thumbnail: ACCA-FM-Lecture-01-thumbnail.jpg
+Subtitles: ACCA-FM-Lecture-01.srt
+Title: ACCA FM Lecture 1: Objectives and stakeholders | Financial Management
+Description:
+What financial management is and its three decisions, shareholder wealth maximisation and other financial objectives, stakeholders and agency theory, measuring achievement with ROCE, ROE, EPS, DPS and total shareholder return, managerial rewards and corporate governance, and objectives and value for money in not-for-profit organisations.
+
+By the end you should be able to:
+- Explain the nature and purpose of financial management and its three decisions
+- Discuss shareholder wealth, profit and EPS as financial objectives
+- Identify stakeholders and explain agency theory
+- Measure achievement with ROCE, ROE, EPS, DPS and TSR
+- Explain how rewards and regulation align managers with shareholders
+- Discuss objectives and value for money in not-for-profit organisations
+
+Chapters:
+0:00 Introduction
+1:15 Warm-up
+2:03 1.1 What financial management is
+6:06 1.2 Financial objectives
+10:02 1.3 Stakeholders and agency theory
+13:57 1.4 Measuring achievement
+18:14 1.5 Aligning managers with shareholders
+22:08 1.6 Not-for-profit organisations
+26:00 Case study
+29:11 Exam practice
+30:38 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-management/lecture-01.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-management/
+Syllabus areas: A1a–A4c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FM, Financial Management, Objectives and stakeholders, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 2
+------------------------------------------------------------
+Video file: ACCA-FM-Lecture-02.mp4
+Thumbnail: ACCA-FM-Lecture-02-thumbnail.jpg
+Subtitles: ACCA-FM-Lecture-02.srt
+Title: ACCA FM Lecture 2: Economic and financial environment | Financial Management
+Description:
+Macroeconomic policy targets and fiscal, monetary, interest rate and exchange rate policy, how government policy affects business, competition policy, government assistance, green policies and governance regulation, money and capital markets, financial intermediaries, stock and bond markets, the risk-return trade-off, Fintech, and money market instruments.
+
+By the end you should be able to:
+- Explain macroeconomic targets and fiscal, monetary, interest rate and exchange rate policy
+- Explain how government policy affects business planning
+- Explain money and capital markets and the role of financial intermediaries
+- Explain stock and bond markets and the risk-return trade-off
+- Explain how Fintech is changing financial markets
+- Explain and apply money market instruments
+
+Chapters:
+0:00 Introduction
+1:06 Warm-up
+1:54 2.1 Economic policy targets and tools
+5:46 2.2 How government policy affects business
+9:45 2.3 Financial markets and intermediaries
+13:23 2.4 Stock markets, bonds and the risk-return trade-off
+16:54 2.5 Fintech
+20:12 2.6 Money market instruments
+24:24 Case study
+27:10 Exam practice
+28:31 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-management/lecture-02.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-management/
+Syllabus areas: B1a–B3c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FM, Financial Management, Economic and financial environment, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 3
+------------------------------------------------------------
+Video file: ACCA-FM-Lecture-03.mp4
+Thumbnail: ACCA-FM-Lecture-03-thumbnail.jpg
+Subtitles: ACCA-FM-Lecture-03.srt
+Title: ACCA FM Lecture 3: Working capital and the cycle | Financial Management
+Description:
+The nature and elements of working capital, the conflict between liquidity and profitability, overtrading, the cash operating cycle, inventory, receivables and payables days, current and quick ratios, sales to net working capital, and the investment in working capital and what drives it.
+
+By the end you should be able to:
+- Describe the nature and elements of working capital
+- Discuss the conflict between liquidity and profitability, and overtrading
+- Explain the cash operating cycle
+- Calculate inventory, receivables and payables days
+- Calculate and interpret liquidity ratios
+- Calculate the investment in working capital and its drivers
+
+Chapters:
+0:00 Introduction
+1:04 Warm-up
+1:54 3.1 What working capital is
+5:28 3.2 Liquidity versus profitability
+9:13 3.3 The cash operating cycle
+12:31 3.4 Calculating the cycle
+16:47 3.5 Liquidity ratios
+20:16 3.6 The investment in working capital
+24:48 Case study
+27:46 Exam practice
+29:19 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-management/lecture-03.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-management/
+Syllabus areas: C1a–C2b, C3a
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FM, Financial Management, Working capital and the cycle, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 4
+------------------------------------------------------------
+Video file: ACCA-FM-Lecture-04.mp4
+Thumbnail: ACCA-FM-Lecture-04-thumbnail.jpg
+Subtitles: ACCA-FM-Lecture-04.srt
+Title: ACCA FM Lecture 4: Inventory, receivables and payables | Financial Management
+Description:
+The economic order quantity, bulk purchase discounts and reorder levels, just-in-time inventory, assessing creditworthiness and collecting debts, the cost of early settlement discounts, factoring and invoice discounting, using trade credit, and managing foreign receivables and payables.
+
+By the end you should be able to:
+- Calculate and apply the economic order quantity
+- Evaluate bulk purchase discounts and set reorder levels
+- Discuss and evaluate just-in-time inventory
+- Explain how to assess, manage and collect receivables
+- Evaluate early settlement discounts, factoring and invoice discounting
+- Explain how to use trade credit and manage foreign receivables and payables
+
+Chapters:
+0:00 Introduction
+0:56 Warm-up
+1:48 4.1 The economic order quantity
+5:40 4.2 Bulk discounts and reorder levels
+9:28 4.3 Just-in-time
+12:53 4.4 Managing receivables
+16:13 4.5 Early settlement discounts and factoring
+20:47 4.6 Payables and foreign trade
+25:00 Case study
+28:03 Exam practice
+29:25 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-management/lecture-04.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-management/
+Syllabus areas: C2c–C2e
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FM, Financial Management, Inventory, receivables and payables, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 5
+------------------------------------------------------------
+Video file: ACCA-FM-Lecture-05.mp4
+Thumbnail: ACCA-FM-Lecture-05-thumbnail.jpg
+Subtitles: ACCA-FM-Lecture-05.srt
+Title: ACCA FM Lecture 5: Cash and working capital funding | Financial Management
+Description:
+Why businesses hold cash, cash flow forecasts, the Baumol and Miller-Orr cash management models, centralised treasury management, investing short-term surpluses, permanent and fluctuating current assets, and aggressive, conservative and matching funding policies.
+
+By the end you should be able to:
+- Explain the reasons for holding cash and the role of cash flow forecasts
+- Prepare a cash flow forecast
+- Apply the Baumol cash management model
+- Apply the Miller-Orr cash management model
+- Explain centralised treasury management and short-term investment
+- Evaluate working capital funding strategies
+
+Chapters:
+0:00 Introduction
+0:56 Warm-up
+1:43 5.1 Why hold cash, and cash flow forecasts
+5:08 5.2 Preparing a cash flow forecast
+9:05 5.3 The Baumol model
+13:01 5.4 The Miller-Orr model
+17:14 5.5 Treasury and short-term investment
+20:39 5.6 Funding working capital
+24:33 Case study
+27:24 Exam practice
+29:10 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-management/lecture-05.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-management/
+Syllabus areas: C2f, C3b
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FM, Financial Management, Cash and working capital funding, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 6
+------------------------------------------------------------
+Video file: ACCA-FM-Lecture-06.mp4
+Thumbnail: ACCA-FM-Lecture-06-thumbnail.jpg
+Subtitles: ACCA-FM-Lecture-06.srt
+Title: ACCA FM Lecture 6: Payback, ARR and NPV | Financial Management
+Description:
+Relevant cash flows for investment decisions, the payback period, the accounting rate of return (ROCE), the time value of money and discounting, net present value with annuities and perpetuities, discounted payback, and why discounted cash flow methods are better than non-discounted ones.
+
+By the end you should be able to:
+- Identify relevant cash flows for investment projects
+- Calculate payback and discuss its usefulness
+- Calculate ARR and discuss its usefulness
+- Explain the time value of money, compounding and discounting
+- Calculate NPV, including annuities and perpetuities
+- Calculate discounted payback and explain why DCF is superior
+
+Chapters:
+0:00 Introduction
+1:09 Warm-up
+1:58 6.1 Relevant cash flows
+5:59 6.2 Payback period
+9:38 6.3 Accounting rate of return
+13:36 6.4 The time value of money
+17:36 6.5 Net present value
+22:08 6.6 Discounted payback and why DCF is better
+25:44 Case study
+28:24 Exam practice
+29:58 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-management/lecture-06.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-management/
+Syllabus areas: D1a–D1e, D1g
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FM, Financial Management, Payback, ARR and NPV, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 7
+------------------------------------------------------------
+Video file: ACCA-FM-Lecture-07.mp4
+Thumbnail: ACCA-FM-Lecture-07-thumbnail.jpg
+Subtitles: ACCA-FM-Lecture-07.srt
+Title: ACCA FM Lecture 7: IRR, inflation and tax | Financial Management
+Description:
+The internal rate of return by linear interpolation, the relative merits of NPV and IRR, real and nominal cash flows and the Fisher equation, specific and general inflation in NPV, tax on project profits, tax-allowable depreciation and balancing allowances, and after-tax discount rates.
+
+By the end you should be able to:
+- Calculate the IRR by linear interpolation
+- Discuss the relative merits of NPV and IRR
+- Explain real and nominal rates and apply the Fisher equation
+- Apply specific inflation rates in an NPV calculation
+- Calculate tax on project cash flows and tax-allowable depreciation
+- Prepare an after-tax NPV and apply after-tax discount rates
+
+Chapters:
+0:00 Introduction
+1:03 Warm-up
+1:52 7.1 The internal rate of return
+5:47 7.2 NPV versus IRR
+10:04 7.3 Real and nominal rates
+14:20 7.4 Specific inflation in NPV
+18:24 7.5 Tax and tax-allowable depreciation
+23:12 7.6 After-tax NPV and discount rates
+27:29 Case study
+30:27 Exam practice
+31:54 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-management/lecture-07.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-management/
+Syllabus areas: D1f, D1h, D2a–D2c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FM, Financial Management, IRR, inflation and tax, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 8
+------------------------------------------------------------
+Video file: ACCA-FM-Lecture-08.mp4
+Thumbnail: ACCA-FM-Lecture-08-thumbnail.jpg
+Subtitles: ACCA-FM-Lecture-08.srt
+Title: ACCA FM Lecture 8: Risk and special decisions | Financial Management
+Description:
+Risk and uncertainty in investment appraisal, sensitivity analysis, expected NPV and probability analysis, simulation, adjusted payback and risk-adjusted discount rates, lease or buy decisions, asset replacement using equivalent annual cost, and single-period capital rationing with profitability indexes.
+
+By the end you should be able to:
+- Distinguish risk and uncertainty and apply sensitivity analysis
+- Apply expected NPV and probability analysis
+- Explain simulation, adjusted payback and risk-adjusted discount rates
+- Evaluate leasing against borrowing to buy
+- Evaluate asset replacement using equivalent annual cost
+- Evaluate single-period capital rationing
+
+Chapters:
+0:00 Introduction
+1:01 Warm-up
+1:43 8.1 Sensitivity analysis
+5:59 8.2 Expected NPV
+9:56 8.3 Simulation, adjusted payback and risk-adjusted rates
+14:08 8.4 Lease or buy
+18:46 8.5 Asset replacement
+23:25 8.6 Capital rationing
+27:45 Case study
+30:49 Exam practice
+32:15 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-management/lecture-08.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-management/
+Syllabus areas: D3a–D4c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FM, Financial Management, Risk and special decisions, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 9
+------------------------------------------------------------
+Video file: ACCA-FM-Lecture-09.mp4
+Thumbnail: ACCA-FM-Lecture-09-thumbnail.jpg
+Subtitles: ACCA-FM-Lecture-09.srt
+Title: ACCA FM Lecture 9: Sources of finance | Financial Management
+Description:
+Short-term finance, long-term debt, preference shares, equity and venture capital, rights issues and the theoretical ex-rights price, placings, public offers and listing, retained earnings and dividend policy, Islamic finance, and the financing problems and sources of finance for small and medium-sized enterprises.
+
+By the end you should be able to:
+- Identify and discuss short-term sources of finance
+- Identify and discuss long-term debt, preference shares, equity and venture capital
+- Explain rights issues, placings, public offers and listing, and calculate TERP
+- Discuss internal finance and the dividend decision
+- Explain the principles and instruments of Islamic finance
+- Explain the financing problems of SMEs and the sources available to them
+
+Chapters:
+0:00 Introduction
+1:09 Warm-up
+1:58 9.1 Short-term finance
+5:42 9.2 Long-term debt, preference shares and equity
+9:52 9.3 Raising equity: rights issues and more
+14:24 9.4 Retained earnings and dividend policy
+18:39 9.5 Islamic finance
+22:46 9.6 Financing small businesses
+27:27 Case study
+30:16 Exam practice
+31:34 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-management/lecture-09.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-management/
+Syllabus areas: E1a–E1e, E5a–E5d
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FM, Financial Management, Sources of finance, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 10
+------------------------------------------------------------
+Video file: ACCA-FM-Lecture-10.mp4
+Thumbnail: ACCA-FM-Lecture-10-thumbnail.jpg
+Subtitles: ACCA-FM-Lecture-10.srt
+Title: ACCA FM Lecture 10: The cost of capital | Financial Management
+Description:
+The cost of equity using the dividend growth model, estimating dividend growth, systematic and unsystematic risk and portfolio theory, the capital asset pricing model, the cost of irredeemable, redeemable and convertible debt, preference shares and bank debt, and the weighted average cost of capital using market and book values.
+
+By the end you should be able to:
+- Calculate the cost of equity using the dividend growth model
+- Estimate dividend growth from past dividends and Gordon's model
+- Explain systematic and unsystematic risk and portfolio theory
+- Calculate the cost of equity using the CAPM and discuss its assumptions
+- Calculate the cost of irredeemable, redeemable and convertible debt, preference shares and bank debt
+- Calculate the WACC using market and book values
+
+Chapters:
+0:00 Introduction
+1:13 Warm-up
+2:08 10.1 The dividend growth model
+6:08 10.2 Estimating dividend growth
+9:59 10.3 Systematic risk and portfolio theory
+14:00 10.4 The capital asset pricing model
+18:06 10.5 The cost of debt
+22:52 10.6 The weighted average cost of capital
+27:15 Case study
+30:16 Exam practice
+31:50 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-management/lecture-10.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-management/
+Syllabus areas: E2a–E2c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FM, Financial Management, The cost of capital, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 11
+------------------------------------------------------------
+Video file: ACCA-FM-Lecture-11.mp4
+Thumbnail: ACCA-FM-Lecture-11-thumbnail.jpg
+Subtitles: ACCA-FM-Lecture-11.srt
+Title: ACCA FM Lecture 11: Capital structure | Financial Management
+Description:
+The creditor hierarchy and the relative costs of debt and equity, the problems of high gearing, gearing and interest cover ratios, operating and financial gearing, the effect of financing choices on EPS and risk, the traditional view and Miller and Modigliani's theories of capital structure, market imperfections and pecking order theory, when to use the WACC, and project-specific discount rates using asset betas.
+
+By the end you should be able to:
+- Describe the creditor hierarchy and explain the problems of high gearing
+- Measure gearing, interest cover and the effect of financing on EPS and risk
+- Describe the traditional view and Miller and Modigliani's view without tax
+- Explain MM with tax, market imperfections and pecking order theory
+- Explain when the WACC can be used to appraise projects
+- Calculate a project-specific cost of capital using CAPM and asset betas
+
+Chapters:
+0:00 Introduction
+1:13 Warm-up
+2:06 11.1 Gearing and financial risk
+6:07 11.2 Measuring gearing and its effects
+11:05 11.3 The traditional view and MM without tax
+15:03 11.4 MM with tax, imperfections and pecking order
+19:41 11.5 When to use the WACC
+23:28 11.6 Project-specific discount rates
+28:01 Case study
+31:36 Exam practice
+33:13 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-management/lecture-11.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-management/
+Syllabus areas: E3a–E4d
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FM, Financial Management, Capital structure, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 12
+------------------------------------------------------------
+Video file: ACCA-FM-Lecture-12.mp4
+Thumbnail: ACCA-FM-Lecture-12-thumbnail.jpg
+Subtitles: ACCA-FM-Lecture-12.srt
+Title: ACCA FM Lecture 12: Valuations | Financial Management
+Description:
+Why businesses and shares are valued and the information needed, asset-based valuations, income-based valuations using P/E ratios and earnings yield, cash-flow valuations using the dividend growth model and discounted free cash flows, valuing debt, preference shares and convertibles, the efficient market hypothesis, and practical and behavioural influences on share prices.
+
+By the end you should be able to:
+- Explain why businesses are valued and the information needed
+- Value a business using asset bases
+- Value a business using P/E ratios and earnings yield
+- Value shares and businesses using the dividend growth model and DCF
+- Value debt, preference shares and convertibles
+- Explain the efficient market hypothesis, practical factors and behavioural finance
+
+Chapters:
+0:00 Introduction
+1:07 Warm-up
+1:52 12.1 Why value a business, and asset-based values
+5:45 12.2 P/E ratios and earnings yield
+9:24 12.3 Cash-flow valuations
+13:49 12.4 Valuing debt and convertibles
+17:44 12.5 The efficient market hypothesis
+21:27 12.6 Practical influences and behavioural finance
+25:27 Case study
+28:51 Exam practice
+30:29 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-management/lecture-12.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-management/
+Syllabus areas: F1a–F4d
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FM, Financial Management, Valuations, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 13
+------------------------------------------------------------
+Video file: ACCA-FM-Lecture-13.mp4
+Thumbnail: ACCA-FM-Lecture-13-thumbnail.jpg
+Subtitles: ACCA-FM-Lecture-13.srt
+Title: ACCA FM Lecture 13: Currency risk | Financial Management
+Description:
+Transaction, translation and economic exposure, the causes of exchange rate movements including the balance of payments, purchasing power parity, interest rate parity and the four-way equivalence model, forecasting exchange rates, internal hedging by invoicing currency, netting, matching and leading and lagging, forward contracts and money market hedges, and an introduction to currency futures, options and swaps.
+
+By the end you should be able to:
+- Describe transaction, translation and economic risk
+- Explain the causes of exchange rate movements
+- Forecast exchange rates using PPP and interest rate parity
+- Evaluate internal hedging techniques
+- Calculate and compare forward and money market hedges
+- Describe currency futures, options and swaps
+
+Chapters:
+0:00 Introduction
+1:04 Warm-up
+1:45 13.1 Three kinds of currency risk
+5:28 13.2 Why exchange rates move
+9:25 13.3 Internal hedging
+12:37 13.4 Forward contracts
+16:08 13.5 Money market hedges
+19:56 13.6 Futures, options and swaps
+23:26 Case study
+26:35 Exam practice
+28:19 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-management/lecture-13.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-management/
+Syllabus areas: G1a, G2a–c, G3a–c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FM, Financial Management, Currency risk, ACCA exam, accounting
+
+------------------------------------------------------------
+LECTURE 14
+------------------------------------------------------------
+Video file: ACCA-FM-Lecture-14.mp4
+Thumbnail: ACCA-FM-Lecture-14-thumbnail.jpg
+Subtitles: ACCA-FM-Lecture-14.srt
+Title: ACCA FM Lecture 14: Interest rate risk | Financial Management
+Description:
+Gap exposure and basis risk, the causes of interest rate changes, the term structure of interest rates and yield curves, expectations, liquidity preference and market segmentation theories, internal hedging by matching and smoothing, forward rate agreements, and an introduction to interest rate futures, options and swaps.
+
+By the end you should be able to:
+- Describe interest rate risk, gap exposure and basis risk
+- Explain the causes of interest rate changes and the yield curve
+- Explain the expectations, liquidity preference and market segmentation theories
+- Evaluate internal techniques for managing interest rate risk
+- Calculate the effect of a forward rate agreement
+- Describe interest rate futures, options and swaps
+
+Chapters:
+0:00 Introduction
+1:01 Warm-up
+1:47 14.1 What is interest rate risk?
+5:35 14.2 Yield curves
+8:49 14.3 Yield curve theories
+12:04 14.4 Internal hedging of interest rate risk
+15:16 14.5 Forward rate agreements
+18:47 14.6 Interest rate futures, options and swaps
+22:40 Case study
+25:52 Exam practice
+27:25 Summary
+
+Lecture page with microteaches, slides and exercises: https://andrewprimmer.com/teaching/acca/financial-management/lecture-14.html
+Full course: https://andrewprimmer.com/teaching/acca/financial-management/
+Syllabus areas: G1b, G2d, G4a–c
+
+Independent study material; not produced or endorsed by ACCA.
+
+Tags: ACCA, ACCA FM, Financial Management, Interest rate risk, ACCA exam, accounting
+
