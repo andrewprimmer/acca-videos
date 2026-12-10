@@ -1,0 +1,159 @@
+# Renders ACCA course videos on GitHub's servers.
+# Run from the Actions tab: "Render ACCA videos" > Run workflow.
+# Short videos are committed to <course>/videos and <course>/posters in this repo,
+# which GitHub Pages serves at https://andrewprimmer.com/acca-videos/.
+# Full lecture videos are attached to a release "<course>-lectures" for YouTube.
+# Scripts and narration come from teaching/acca/<course>/source in andrewprimmer.github.io.
+name: Render ACCA videos
+
+on:
+  workflow_dispatch:
+    inputs:
+      course:
+        description: Course folder under teaching/acca
+        type: choice
+        options: [financial-management, financial-reporting, audit-and-assurance, corporate-and-business-law, taxation, performance-management]
+      lectures:
+        description: Lectures to render, e.g. 1-14 or 3,5,9
+        default: 1-14
+      parts:
+        description: What to render
+        type: choice
+        default: both
+        options: [both, microteaches, full-lectures]
+      redo:
+        description: Re-render short videos that already exist
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: render-${{ inputs.course }}
+  cancel-in-progress: false
+
+env:
+  COURSE: ${{ inputs.course }}
+  TTS_DIR: /home/claude/tts
+  KOKORO_DIR: /home/claude/tts
+  FONT_DIR: /usr/share/fonts/truetype/google-fonts/ofl/firasans
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          s = "${{ inputs.lectures }}".replace(" ", ""); out = []
+          for part in s.split(","):
+              if "-" in part:
+                  a, b = part.split("-"); out += list(range(int(a), int(b) + 1))
+              elif part: out.append(int(part))
+          print("matrix=" + json.dumps(sorted(set(n for n in out if 1 <= n <= 14))))
+          PY
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix:
+        lecture: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            ${{ inputs.course }}
+      - uses: actions/checkout@v4
+        with:
+          repository: andrewprimmer/andrewprimmer.github.io
+          path: site
+          sparse-checkout: teaching/acca/${{ inputs.course }}/source
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q kokoro-onnx soundfile numpy pillow qrcode
+          sudo mkdir -p /home/claude/tts && sudo chown -R "$(id -u):$(id -g)" /home/claude
+      - name: Voice model cache
+        uses: actions/cache@v4
+        with:
+          path: /home/claude/tts
+          key: kokoro-v1.0
+      - name: Set up build folder
+        run: bash scripts/acca-setup.sh
+      - name: Render short videos
+        if: inputs.parts != 'full-lectures'
+        run: |
+          cd "$ROOT"; n=$(printf %02d ${{ matrix.lecture }})
+          ids=$(python3 -c "
+          import json, os
+          d = json.load(open('lectures/L$n.json'))
+          have = '$GITHUB_WORKSPACE/$COURSE/videos'
+          redo = '${{ inputs.redo }}' == 'true'
+          print(' '.join(v['id'] for v in d['videos'] if redo or not os.path.exists(os.path.join(have, v['id'].replace('.', '-') + '.mp4'))))")
+          echo "To render: ${ids:-none}"
+          if [ -n "$ids" ]; then python3 src/render.py scripts/L$n.json out $ids; fi
+      - name: Render full lecture
+        if: inputs.parts != 'microteaches'
+        run: |
+          cd "$ROOT"; n=$(printf %02d ${{ matrix.lecture }})
+          python3 src/lecture_render.py lectures/L$n.json lecture_out
+      - uses: actions/upload-artifact@v4
+        if: inputs.parts != 'full-lectures'
+        with:
+          name: micro-${{ matrix.lecture }}
+          path: |
+            ${{ env.ROOT }}/out/videos
+            ${{ env.ROOT }}/out/posters
+          if-no-files-found: ignore
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: inputs.parts != 'microteaches'
+        with:
+          name: lecture-${{ matrix.lecture }}
+          path: ${{ env.ROOT }}/lecture_out
+          if-no-files-found: ignore
+          retention-days: 30
+
+  publish:
+    needs: render
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/art
+      - name: Add short videos
+        run: bash scripts/add-videos.sh /tmp/art
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$COURSE"
+          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
+          git commit -q -m "$COURSE: add rendered videos (lectures ${{ inputs.lectures }})"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 10; done
+          curl -s -X POST -H "Authorization: Bearer ${{ github.token }}" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/pages/builds" > /dev/null || true
+      - name: Attach full lectures to a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          files=$(find /tmp/art -path '*/lecture-*/*' -type f \( -name '*.mp4' -o -name '*.srt' -o -name '*-chapters.txt' -o -name '*-thumbnail.jpg' \))
+          [ -z "$files" ] && { echo "No full lectures"; exit 0; }
+          tag="$COURSE-lectures"
+          gh release view "$tag" > /dev/null 2>&1 || gh release create "$tag" --title "ACCA $COURSE full lectures" \
+            --notes "Full narrated lecture videos with captions (.srt), YouTube chapters and thumbnails. Download, upload to YouTube, then put the video IDs in the course's source/course.json under \"youtube\"." --latest=false
+          gh release upload "$tag" $files --clobber
